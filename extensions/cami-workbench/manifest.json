@@ -1,0 +1,34 @@
+{
+  "id": "cami-workbench",
+  "name": "Cami Workbench",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Quick access to common IDE views plus small reference panels for everyday development.",
+  "contributes": {
+    "commands": [
+      { "id": "open-explorer", "title": "Workbench: Open Explorer", "action": "show-explorer" },
+      { "id": "open-search", "title": "Workbench: Search Workspace", "action": "show-search" },
+      { "id": "open-git", "title": "Workbench: Open Source Control", "action": "show-git" },
+      { "id": "open-tasks", "title": "Workbench: Open Tasks", "action": "show-tasks" },
+      { "id": "open-gole", "title": "Workbench: Open Gole", "action": "show-gole" },
+      { "id": "open-terminal", "title": "Workbench: Toggle Terminal", "action": "toggle-terminal" }
+    ],
+    "menus": [
+      { "id": "menu-explorer", "title": "Workbench Menu: Explorer", "command": "open-explorer" },
+      { "id": "menu-search", "title": "Workbench Menu: Search", "command": "open-search" },
+      { "id": "menu-terminal", "title": "Workbench Menu: Terminal", "command": "open-terminal" }
+    ],
+    "panels": [
+      {
+        "id": "git-quick-reference",
+        "title": "Git Quick Reference",
+        "content": "git status\ngit switch -c feature/name\ngit add <file>\ngit commit -m 'Describe the change'\ngit log --oneline --graph"
+      },
+      {
+        "id": "web-quick-reference",
+        "title": "Web Quick Reference",
+        "content": "HTML: semantic structure\nCSS: layout and presentation\nJavaScript: browser behavior\nUse the Cami terminal to run your project's own development server."
+      }
+    ]
+  }
+}

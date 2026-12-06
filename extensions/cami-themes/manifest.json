@@ -1,0 +1,119 @@
+{
+  "id": "cami-themes",
+  "name": "Cami Theme Collection",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Four editor themes for different lighting and color preferences.",
+  "contributes": {
+    "themes": [
+      {
+        "id": "nord",
+        "label": "Nord",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#2e3440",
+          "editor.foreground": "#d8dee9",
+          "editorLineNumber.foreground": "#616e88",
+          "editorLineNumber.activeForeground": "#d8dee9",
+          "editorCursor.foreground": "#88c0d0",
+          "editor.selectionBackground": "#434c5e",
+          "editor.inactiveSelectionBackground": "#3b4252",
+          "editor.lineHighlightBackground": "#353c4a",
+          "editorWidget.background": "#3b4252",
+          "editorWidget.border": "#4c566a"
+        },
+        "rules": [
+          { "token": "comment", "foreground": "#616e88", "fontStyle": "italic" },
+          { "token": "keyword", "foreground": "#81a1c1" },
+          { "token": "keyword.control", "foreground": "#81a1c1" },
+          { "token": "string", "foreground": "#a3be8c" },
+          { "token": "number", "foreground": "#b48ead" },
+          { "token": "type", "foreground": "#8fbcbb" },
+          { "token": "function", "foreground": "#88c0d0" },
+          { "token": "variable", "foreground": "#d8dee9" }
+        ]
+      },
+      {
+        "id": "solarized-dark",
+        "label": "Solarized Dark",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#002b36",
+          "editor.foreground": "#839496",
+          "editorLineNumber.foreground": "#586e75",
+          "editorLineNumber.activeForeground": "#93a1a1",
+          "editorCursor.foreground": "#2aa198",
+          "editor.selectionBackground": "#073642",
+          "editor.inactiveSelectionBackground": "#073642",
+          "editor.lineHighlightBackground": "#073642",
+          "editorWidget.background": "#073642",
+          "editorWidget.border": "#586e75"
+        },
+        "rules": [
+          { "token": "comment", "foreground": "#586e75", "fontStyle": "italic" },
+          { "token": "keyword", "foreground": "#859900" },
+          { "token": "keyword.control", "foreground": "#cb4b16" },
+          { "token": "string", "foreground": "#2aa198" },
+          { "token": "number", "foreground": "#d33682" },
+          { "token": "type", "foreground": "#b58900" },
+          { "token": "function", "foreground": "#268bd2" },
+          { "token": "variable", "foreground": "#839496" }
+        ]
+      },
+      {
+        "id": "monokai",
+        "label": "Monokai",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#272822",
+          "editor.foreground": "#f8f8f2",
+          "editorLineNumber.foreground": "#75715e",
+          "editorLineNumber.activeForeground": "#f8f8f2",
+          "editorCursor.foreground": "#f8f8f0",
+          "editor.selectionBackground": "#49483e",
+          "editor.inactiveSelectionBackground": "#3e3d32",
+          "editor.lineHighlightBackground": "#2d2e27",
+          "editorWidget.background": "#30312a",
+          "editorWidget.border": "#49483e"
+        },
+        "rules": [
+          { "token": "comment", "foreground": "#75715e", "fontStyle": "italic" },
+          { "token": "keyword", "foreground": "#f92672" },
+          { "token": "keyword.control", "foreground": "#f92672" },
+          { "token": "string", "foreground": "#e6db74" },
+          { "token": "number", "foreground": "#ae81ff" },
+          { "token": "type", "foreground": "#66d9ef" },
+          { "token": "function", "foreground": "#a6e22e" },
+          { "token": "variable", "foreground": "#f8f8f2" }
+        ]
+      },
+      {
+        "id": "tokyo-night",
+        "label": "Tokyo Night",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#1a1b26",
+          "editor.foreground": "#c0caf5",
+          "editorLineNumber.foreground": "#3b4261",
+          "editorLineNumber.activeForeground": "#a9b1d6",
+          "editorCursor.foreground": "#7aa2f7",
+          "editor.selectionBackground": "#283457",
+          "editor.inactiveSelectionBackground": "#24283b",
+          "editor.lineHighlightBackground": "#1f2335",
+          "editorWidget.background": "#24283b",
+          "editorWidget.border": "#3b4261"
+        },
+        "rules": [
+          { "token": "comment", "foreground": "#565f89", "fontStyle": "italic" },
+          { "token": "keyword", "foreground": "#bb9af7" },
+          { "token": "keyword.control", "foreground": "#9d7cd8" },
+          { "token": "string", "foreground": "#9ece6a" },
+          { "token": "number", "foreground": "#ff9e64" },
+          { "token": "type", "foreground": "#2ac3de" },
+          { "token": "function", "foreground": "#7aa2f7" },
+          { "token": "variable", "foreground": "#c0caf5" }
+        ]
+      }
+    ]
+  }
+}

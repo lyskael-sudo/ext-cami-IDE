@@ -1,0 +1,78 @@
+{
+  "id": "cami-language-pack",
+  "name": "Cami Extra Languages",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Basic syntax highlighting and editing support for five additional programming and configuration languages.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "zig",
+        "extensions": [".zig"],
+        "aliases": ["Zig"],
+        "keywords": [
+          "addrspace", "align", "allowzero", "and", "anyframe", "anytype", "asm",
+          "async", "await", "break", "callconv", "catch", "comptime", "const",
+          "continue", "defer", "else", "enum", "errdefer", "error", "export",
+          "extern", "false", "fn", "for", "if", "inline", "noalias", "noinline",
+          "nosuspend", "opaque", "or", "orelse", "packed", "pub", "resume",
+          "return", "linksection", "struct", "suspend", "switch", "test", "threadlocal",
+          "true", "try", "union", "unreachable", "usingnamespace", "var", "volatile",
+          "while"
+        ],
+        "lineComment": "//",
+        "brackets": [["{", "}"], ["[", "]"], ["(", ")"]]
+      },
+      {
+        "id": "nix",
+        "extensions": [".nix"],
+        "aliases": ["Nix"],
+        "keywords": [
+          "assert", "else", "false", "if", "in", "inherit", "let", "or",
+          "rec", "then", "true", "with"
+        ],
+        "lineComment": "#",
+        "blockComment": ["/*", "*/"],
+        "brackets": [["{", "}"], ["[", "]"], ["(", ")"]]
+      },
+      {
+        "id": "hcl",
+        "extensions": [".tf", ".tfvars", ".hcl"],
+        "aliases": ["HCL", "Terraform"],
+        "keywords": [
+          "after", "as", "assert", "check", "data", "dynamic", "else", "for",
+          "for_each", "from", "if", "in", "lifecycle", "locals", "module",
+          "moved", "output", "provider", "resource", "required_providers",
+          "removed", "terraform", "variable"
+        ],
+        "lineComment": "#",
+        "blockComment": ["/*", "*/"],
+        "brackets": [["{", "}"], ["[", "]"], ["(", ")"]]
+      },
+      {
+        "id": "gleam",
+        "extensions": [".gleam"],
+        "aliases": ["Gleam"],
+        "keywords": [
+          "as", "assert", "case", "const", "fn", "if", "import", "let",
+          "macro", "opaque", "panic", "pub", "todo", "try", "type", "use"
+        ],
+        "lineComment": "//",
+        "brackets": [["{", "}"], ["[", "]"], ["(", ")"]]
+      },
+      {
+        "id": "typst",
+        "extensions": [".typ"],
+        "aliases": ["Typst"],
+        "keywords": [
+          "align", "and", "as", "assert", "auto", "context", "else", "for",
+          "from", "if", "import", "include", "in", "let", "none", "not",
+          "or", "show", "some", "while"
+        ],
+        "lineComment": "//",
+        "blockComment": ["/*", "*/"],
+        "brackets": [["{", "}"], ["[", "]"], ["(", ")"]]
+      }
+    ]
+  }
+}

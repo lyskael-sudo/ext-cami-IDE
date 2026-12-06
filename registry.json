@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "id": "cami-themes",
+      "version": "1.0.0",
+      "description": "Four carefully tuned Monaco themes: Nord, Solarized Dark, Monokai, and Tokyo Night.",
+      "manifestPath": "extensions/cami-themes/manifest.json",
+      "sha256": "596f32a20499eea00e14715c4fa2b80ec042c755df6392a4deae46a9d0384a59"
+    },
+    {
+      "id": "cami-language-pack",
+      "version": "1.0.0",
+      "description": "Basic syntax highlighting, comments, and bracket pairs for Zig, Nix, HCL/Terraform, Gleam, and Typst.",
+      "manifestPath": "extensions/cami-language-pack/manifest.json",
+      "sha256": "7e2b26cc035032d2bb7e54f446d1406d2c9d78028cfed0545287900331eb8071"
+    },
+    {
+      "id": "cami-workbench",
+      "version": "1.0.0",
+      "description": "Quick navigation commands and plain-text reference panels for common Cami workflows.",
+      "manifestPath": "extensions/cami-workbench/manifest.json",
+      "sha256": "d5927295d590514e6fc5e08af9e1112c965dd9b5a3a8e0af933318f5f7fc4824"
+    }
+  ]
+}

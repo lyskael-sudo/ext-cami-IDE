@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>theme-peach-blossom</title>
-  <rect width="64" height="64" rx="12" fill="#1f3b16"/>
-  <rect x="11" y="12" width="19" height="19" rx="4" fill="#2e1f27"/>
-  <rect x="34" y="12" width="19" height="19" rx="4" fill="#ffd7c4"/>
-  <rect x="11" y="35" width="19" height="19" rx="4" fill="#8a6b72"/>
-  <rect x="34" y="35" width="19" height="19" rx="4" fill="#ff9db1"/>
-</svg>

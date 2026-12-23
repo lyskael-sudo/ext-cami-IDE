@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>lang-zig</title>
-  <rect width="64" height="64" rx="12" fill="#33163b"/>
-  <path d="M21 20 L11 32 L21 44" fill="none" stroke="#dbcede" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43 20 L53 32 L43 44" fill="none" stroke="#dbcede" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 16 L28 48" fill="none" stroke="#c040e7" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1b2b3b"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#f7a11a" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="translate(8 8) scale(2)">
+    <path d="m23.53 1.02-7.686 3.45h-7.06l-2.98 3.452h7.173L.47 22.98l7.681-3.607h7.065v-.002l2.978-3.45-7.148-.001 12.482-14.9zM0 4.47v14.901h1.883l2.98-3.45H3.451v-8h.942l2.824-3.45H0zm22.117 0-2.98 3.608h1.412v7.844h-.942l-2.98 3.45H24V4.47h-1.883z" fill="#ffffff"/>
+  </g>
 </svg>

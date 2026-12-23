@@ -10,20 +10,16 @@ In Cami, open the **Extensions** activity, choose **Catalogue**, then install an
 extension. To install from a checkout or downloaded file, use **Installer un
 manifeste local** and select that extension's `manifest.json`.
 
-## Catalogue (90 extensions)
+## Catalogue (46 extensions)
 
-- **25 Monaco themes** (Catppuccin, Nord, Gruvbox, One Dark/Light, Tokyo Night,
-  Solarized, Rosé Pine, Dracula, Obsidian, High Contrast, and more).
-- **35 language configurations** (Python, Bash/Shell, C, C++, Rust, Go,
+- **8 Monaco themes**: Nord, Catppuccin Mocha, Tokyo Night, Gruvbox Dark,
+  Monokai, Solarized Light, One Light, and High Contrast.
+- **35 language configurations**: Python, Bash/Shell, C, C++, Rust, Go,
   TypeScript, JavaScript, SQL, Dockerfile, TOML, YAML, INI, Makefile, CMake,
   Nix, Lua, Zig, Kotlin, Swift, Dart, Elixir, Haskell, Ruby, PHP, GraphQL,
-  Prisma, HCL/Terraform, Nginx, HTML, CSS, Markdown, JSON, Gleam, and Typst).
-- **20 productivity packs** with navigation commands and plain-text reference
-  panels (Git, Regex, HTTP codes, Linux CLI, Python, C++ pointers, Docker, SQL,
-  JSON/YAML, workspace trust, Markdown, shortcuts, debugging, tasks, terminal,
-  search, branching, code review, and API references).
-- **10 Gole/workflow packs** for Gole approvals, sessions, tools/MCP, prompts,
-  terminal, debugging, tasks, search, and settings/trust workflows.
+  Prisma, HCL/Terraform, Nginx, HTML, CSS, Markdown, JSON, Gleam, and Typst.
+- **3 productivity packs**: Cami Workbench for navigation, Keyboard Shortcuts
+  for platform-specific shortcuts, and Git Cheat Sheet for common Git commands.
 
 Each extension lives in `extensions/<id>/` with:
 
@@ -32,7 +28,7 @@ manifest.json
 icon.svg
 ```
 
-`registry.json` at the repository root lists all 90 entries with the exact
+`registry.json` at the repository root lists all 46 entries with the exact
 SHA-256 of each manifest's UTF-8 bytes.
 
 Language contributions provide basic syntax highlighting, comments, and bracket
@@ -41,32 +37,29 @@ pairs. They do not install language servers, formatters, or debuggers.
 ## Generate and validate
 
 ```sh
-node scripts/generate-catalog.mjs
+node scripts/build-icons-and-catalog.mjs
 node scripts/validate-catalog.mjs
 ```
 
-The generator deterministically writes the 90 extension folders, icons, manifests,
-and `registry.json`. The validator checks the entry count, unique IDs, manifest
-schema, allowed command actions, menu references, plain-text panels, theme bases,
+The build script rebuilds the curated 46-entry registry and regenerates icons.
+It uses `simple-icons` when available and falls back to distinct monogram or
+theme-palette badges otherwise. It recalculates the SHA-256 of every manifest.
+The validator checks the entry count, unique IDs, manifest schema, allowed
+command actions, menu references, plain-text panels, theme bases,
 extension/language patterns, file contents, 64x64 icons without scripts or
-external references, and every SHA-256. It also enforces the 25/35/20/10
-distribution.
+external references, icon distinctness, and every SHA-256. It enforces the
+8/35/3 distribution and rejects Gole/workflow entries.
 
 ## Publish an extension
 
 1. Add `extensions/<extension-id>/manifest.json` and `icon.svg`.
 2. Keep the manifest within the declarative schema documented in
    [Cami's extension guide](https://github.com/lyskael-sudo/cami-IDE/blob/main/EXTENSIONS.md).
-3. Calculate the exact manifest SHA-256:
-
-   ```sh
-   sha256sum extensions/<extension-id>/manifest.json
-   ```
-
-4. Add an entry to `registry.json` using that hash and the matching semantic
-   version and path.
-5. Run `node scripts/validate-catalog.mjs`.
-6. Test installation in Cami and submit a pull request.
+3. Add the extension ID to `KEEP` in
+   `scripts/build-icons-and-catalog.mjs`.
+4. Run `node scripts/build-icons-and-catalog.mjs` and
+   `node scripts/validate-catalog.mjs`.
+5. Test installation in Cami and submit a pull request.
 
 Catalogue paths must use `extensions/<id>/manifest.json`. A hash mismatch,
 unsupported contribution, invalid version, or unlisted command action makes

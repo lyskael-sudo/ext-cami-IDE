@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>theme-one-light</title>
-  <rect width="64" height="64" rx="12" fill="#16373b"/>
-  <rect x="11" y="12" width="19" height="19" rx="4" fill="#fafafa"/>
-  <rect x="34" y="12" width="19" height="19" rx="4" fill="#383a42"/>
-  <rect x="11" y="35" width="19" height="19" rx="4" fill="#a0a1a7"/>
-  <rect x="34" y="35" width="19" height="19" rx="4" fill="#a626a4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#fafafa"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#4078f2" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="10" y="10" width="20" height="20" rx="4" fill="#f5f5f5"/>
+  <rect x="34" y="10" width="20" height="20" rx="4" fill="#383a42" opacity="0.92"/>
+  <rect x="10" y="34" width="20" height="20" rx="4" fill="#4078f2"/>
+  <rect x="34" y="34" width="20" height="20" rx="4" fill="#e8e8e8"/>
 </svg>

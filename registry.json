@@ -9,13 +9,6 @@
       "sha256": "0871d3457f0c421e9d10f9acb60fdceaf9527537972d475fdce7fda32e5ded9f"
     },
     {
-      "id": "theme-solarized-dark",
-      "version": "1.0.0",
-      "description": "Thème Solarized Dark pour Monaco, base vs-dark, avec contrastes doux et couleurs canoniques.",
-      "manifestPath": "extensions/theme-solarized-dark/manifest.json",
-      "sha256": "ea2bc24818aed37f2a2e23a88869179165dd5c5b750cdaac7afe47eb506ef484"
-    },
-    {
       "id": "theme-monokai",
       "version": "1.0.0",
       "description": "Thème Monokai pour Monaco, base vs-dark, avec vert foncé chaud et accents magenta et jaune.",
@@ -44,46 +37,11 @@
       "sha256": "d86a76df9df82d43b67f71add6aa2c80860392811c23f52c8e8e23fbbc380ff0"
     },
     {
-      "id": "theme-gruvbox-light",
-      "version": "1.0.0",
-      "description": "Thème Gruvbox Light pour Monaco, base vs, avec papier chaud et accents contrastés.",
-      "manifestPath": "extensions/theme-gruvbox-light/manifest.json",
-      "sha256": "02cf72f1e1b0f99f60d07c525d15df4bae15f06268dd1c2b245feea6a66d0124"
-    },
-    {
-      "id": "theme-one-dark",
-      "version": "1.0.0",
-      "description": "Thème One Dark pour Monaco, base vs-dark, avec bleu-gris et couleurs atomiques.",
-      "manifestPath": "extensions/theme-one-dark/manifest.json",
-      "sha256": "8adc6bafefde4136c0535f8dba759e8d659ea6696b0de1e65be5b83f8c389dd6"
-    },
-    {
       "id": "theme-one-light",
       "version": "1.0.0",
       "description": "Thème One Light pour Monaco, base vs, avec fond neutre et accents bleu et vert.",
       "manifestPath": "extensions/theme-one-light/manifest.json",
       "sha256": "03c172c2b253132154f58293f8277fe63a38980a7e40cdcec00cf68663dbaae8"
-    },
-    {
-      "id": "theme-rose-pine",
-      "version": "1.0.0",
-      "description": "Thème Rosé Pine pour Monaco, base vs-dark, avec prune, saumon et bleu glacial.",
-      "manifestPath": "extensions/theme-rose-pine/manifest.json",
-      "sha256": "a004cfb80370693321afb2dd3bf374555e9bde46e35fa6be5e842e152bf4286d"
-    },
-    {
-      "id": "theme-cyberpunk-cyan",
-      "version": "1.0.0",
-      "description": "Thème Cyberpunk Cyan pour Monaco, base vs-dark, avec cyan, magenta et fond violet noir.",
-      "manifestPath": "extensions/theme-cyberpunk-cyan/manifest.json",
-      "sha256": "72888e2a5d6ab6a538b570c6ea48d35ff499cb181064e28eb4ed457ec100cd80"
-    },
-    {
-      "id": "theme-obsidian",
-      "version": "1.0.0",
-      "description": "Thème Obsidian pour Monaco, base vs-dark, avec gris chaud et bleu de code classique.",
-      "manifestPath": "extensions/theme-obsidian/manifest.json",
-      "sha256": "3296003e344adda7f2104d05a8e92bff42e948273ba53bde7d08f332e55ca1d8"
     },
     {
       "id": "theme-high-contrast",
@@ -93,88 +51,11 @@
       "sha256": "54c52bf2c5f3d4f7625bafdd58d59bd2c11c35eed420319441dfe0e14807c793"
     },
     {
-      "id": "theme-dracula",
-      "version": "1.0.0",
-      "description": "Thème Dracula pour Monaco, base vs-dark, avec violet, rose et vert électrique.",
-      "manifestPath": "extensions/theme-dracula/manifest.json",
-      "sha256": "a33562d434405aba5f4491aee0d8bcb5ae6399730192fd198dd414470a4ca94d"
-    },
-    {
-      "id": "theme-night-owl",
-      "version": "1.0.0",
-      "description": "Thème Night Owl pour Monaco, base vs-dark, avec bleu nuit et verts doux.",
-      "manifestPath": "extensions/theme-night-owl/manifest.json",
-      "sha256": "45c3cac17f765236dbc21ae32d35e3e703490f7ebbecea55bc11496678ecd2cd"
-    },
-    {
-      "id": "theme-palenight",
-      "version": "1.0.0",
-      "description": "Thème Palenight pour Monaco, base vs-dark, avec indigo et lavande.",
-      "manifestPath": "extensions/theme-palenight/manifest.json",
-      "sha256": "3353a4c602dc8e054309ad4ae3da8cdd9265ae3f4f462df737df1cf7969dbcd0"
-    },
-    {
-      "id": "theme-material-darker",
-      "version": "1.0.0",
-      "description": "Thème Material Darker pour Monaco, base vs-dark, avec gris chaud et accents cyan.",
-      "manifestPath": "extensions/theme-material-darker/manifest.json",
-      "sha256": "a9f7207173c44ce5d84c531e0d78d815b44e0cf9dae0f5d8a0e94c24ce4fe4a2"
-    },
-    {
-      "id": "theme-material-ocean",
-      "version": "1.0.0",
-      "description": "Thème Material Ocean pour Monaco, base vs-dark, avec bleu marine et accents cyan.",
-      "manifestPath": "extensions/theme-material-ocean/manifest.json",
-      "sha256": "5e3c34eb99acc9c276e6d58a34e0c1ca00cbf7f1c96e578bfeebee7a6177ce80"
-    },
-    {
-      "id": "theme-synthwave",
-      "version": "1.0.0",
-      "description": "Thème Synthwave pour Monaco, base vs-dark, avec magenta, jaune et bleu électrique.",
-      "manifestPath": "extensions/theme-synthwave/manifest.json",
-      "sha256": "fc6e749b03adbe9430cdb6e04812d472ffbdcf4d0168dba2900bc85afbded572"
-    },
-    {
-      "id": "theme-amber",
-      "version": "1.0.0",
-      "description": "Thème Ambre pour Monaco, base vs-dark, avec orange chaud et fond brun sombre.",
-      "manifestPath": "extensions/theme-amber/manifest.json",
-      "sha256": "6db389679a18c82a4c985efeb2c1aac7469cac2a07203faa7bea5faeb3f3108d"
-    },
-    {
-      "id": "theme-forest",
-      "version": "1.0.0",
-      "description": "Thème Forest pour Monaco, base vs-dark, avec verts profonds et accents cyan.",
-      "manifestPath": "extensions/theme-forest/manifest.json",
-      "sha256": "2614a8a8931968b2e8f9246bea7ddbc413723f09fac59548646f81f0f6f30c4d"
-    },
-    {
-      "id": "theme-lavender",
-      "version": "1.0.0",
-      "description": "Thème Lavender pour Monaco, base vs-dark, avec violet pâle et bleu clair.",
-      "manifestPath": "extensions/theme-lavender/manifest.json",
-      "sha256": "a0c5653505fc319bede859e6ebb2c341ab2b4e7afb706d736977eb756083752d"
-    },
-    {
-      "id": "theme-peach-blossom",
-      "version": "1.0.0",
-      "description": "Thème Peach Blossom pour Monaco, base vs-dark, avec saumon rose et bleu doux.",
-      "manifestPath": "extensions/theme-peach-blossom/manifest.json",
-      "sha256": "92a87d3386f479b735195c948af7587ea942638140cf3decf5b25215ed57df68"
-    },
-    {
       "id": "theme-solarized-light",
       "version": "1.0.0",
       "description": "Thème Solarized Light pour Monaco, base vs, avec crème clair et contrastes maîtrisés.",
       "manifestPath": "extensions/theme-solarized-light/manifest.json",
       "sha256": "2be45bb99c460f4249517012582a3c1cb5e8c81c52d6215bdf9e0aca7dc838ed"
-    },
-    {
-      "id": "theme-everforest",
-      "version": "1.0.0",
-      "description": "Thème Everforest pour Monaco, base vs-dark, avec vert forêt et tonalité naturelle.",
-      "manifestPath": "extensions/theme-everforest/manifest.json",
-      "sha256": "2da15bd0f92fed4029082d1c01133ffaf3a8caea82eec1dd332fd100f362c122"
     },
     {
       "id": "lang-python",
@@ -436,200 +317,11 @@
       "sha256": "4ef79711775b47b02f0b9c3f5bdff978da7b871799a1c7e44665944e16c933f6"
     },
     {
-      "id": "pack-regex-helper",
-      "version": "1.0.0",
-      "description": "Aide texte aux expressions regulieres avec exemples et pièges courants.",
-      "manifestPath": "extensions/pack-regex-helper/manifest.json",
-      "sha256": "699871ac2b59bb82dbe71d47943932962aa60f49dcf3f345f5b47233750b85b0"
-    },
-    {
-      "id": "pack-http-codes",
-      "version": "1.0.0",
-      "description": "Reference des codes de statut HTTP et des en-tetes utiles en clair.",
-      "manifestPath": "extensions/pack-http-codes/manifest.json",
-      "sha256": "5e5d875ff7b18eea75cffa560bceb3097ba07cd388841f3cfe38c8ace3787d33"
-    },
-    {
-      "id": "pack-linux-cli",
-      "version": "1.0.0",
-      "description": "Commandes essentielles de l interface ligne de commande Linux en reference.",
-      "manifestPath": "extensions/pack-linux-cli/manifest.json",
-      "sha256": "307f71797f8631db67bfba2d5097e5618592d1aed909cca0ca58bdbde942198b"
-    },
-    {
-      "id": "pack-python-tips",
-      "version": "1.0.0",
-      "description": "Conseils pratiques pour écrire et debugger du Python dans Cami.",
-      "manifestPath": "extensions/pack-python-tips/manifest.json",
-      "sha256": "9224b00bd49979380a8fe81365217872bc2652ab304eccb8de19440b564c7dca"
-    },
-    {
-      "id": "pack-cpp-pointers",
-      "version": "1.0.0",
-      "description": "Reference sur les pointeurs, references et cycles de vie en C++.",
-      "manifestPath": "extensions/pack-cpp-pointers/manifest.json",
-      "sha256": "28c7ddcdeb63e985610f3b8ac299afaac0880920954c20df1158c2753c1b921f"
-    },
-    {
-      "id": "pack-docker-commands",
-      "version": "1.0.0",
-      "description": "Commandes Docker courantes pour images, conteneurs et volume.",
-      "manifestPath": "extensions/pack-docker-commands/manifest.json",
-      "sha256": "4d8cb6c3e2429ce5503c841ee5ccddce563cd4bdc2ba0a0f348f6e7534fd06a2"
-    },
-    {
-      "id": "pack-sql-quick-ref",
-      "version": "1.0.0",
-      "description": "Reference rapide des commandes SQL pour interroger et modifier des donnees.",
-      "manifestPath": "extensions/pack-sql-quick-ref/manifest.json",
-      "sha256": "a2c9d5d4e967f35c2ab95ddca8ba268219a2665768f98e03e7652ecf014b96ac"
-    },
-    {
-      "id": "pack-json-yaml-tips",
-      "version": "1.0.0",
-      "description": "Conseils de structure pour JSON et YAML et erreurs de formatting courantes.",
-      "manifestPath": "extensions/pack-json-yaml-tips/manifest.json",
-      "sha256": "b5926a035a6e74ab5a3000fd030848dccd76441ece27eff21b23f5847f333f5b"
-    },
-    {
-      "id": "pack-workspace-trust",
-      "version": "1.0.0",
-      "description": "Comprendre la confiance du workspace et les limites du mode restreint.",
-      "manifestPath": "extensions/pack-workspace-trust/manifest.json",
-      "sha256": "2fe12f22c9d4749e6d6e574000218ba7655b49c3a2c6c05f579a92824fd156dc"
-    },
-    {
-      "id": "pack-markdown-guide",
-      "version": "1.0.0",
-      "description": "Guide texte de redaction Markdown pour la documentation et les notes.",
-      "manifestPath": "extensions/pack-markdown-guide/manifest.json",
-      "sha256": "068a1de1aa06ebe20af50c953537b68f3849cbb2d4cd5c603962578fa1cc8773"
-    },
-    {
       "id": "pack-keyboard-shortcuts",
       "version": "1.0.0",
       "description": "Reference des raccourcis Cami sous Windows, Linux et macOS.",
       "manifestPath": "extensions/pack-keyboard-shortcuts/manifest.json",
       "sha256": "e11642b4e9f2951bb0549dc38b6a1ccf0d13b8d838ceeb4430b8fbd2bd397006"
-    },
-    {
-      "id": "pack-debugging-guide",
-      "version": "1.0.0",
-      "description": "Methode de debogage avec points d arrebit, pas a pas et sortie Cami.",
-      "manifestPath": "extensions/pack-debugging-guide/manifest.json",
-      "sha256": "970704ab0bcaf2f3b79293ad57de708135e2573dc2bb29287180f428a2addcce"
-    },
-    {
-      "id": "pack-tasks-guide",
-      "version": "1.0.0",
-      "description": "Utiliser les taches Cami issue de package.json, .cami ou .vscode.",
-      "manifestPath": "extensions/pack-tasks-guide/manifest.json",
-      "sha256": "2c693c217a9354b8cc103e670d43e7370de61b8deb32691175f181933ec3ee88"
-    },
-    {
-      "id": "pack-terminal-guide",
-      "version": "1.0.0",
-      "description": "Conseils pour le terminal integre, les fichiers et le cycle de vie.",
-      "manifestPath": "extensions/pack-terminal-guide/manifest.json",
-      "sha256": "91be4195154947a596d9118a487e65326dd083a91fbdc6d1b6041d68ce72536d"
-    },
-    {
-      "id": "pack-search-guide",
-      "version": "1.0.0",
-      "description": "Utiliser la recherche de fichiers et la recherche textuelle du workspace.",
-      "manifestPath": "extensions/pack-search-guide/manifest.json",
-      "sha256": "a5c04631661cb31d6d4839f614df9751294d13481b739a1145714f2a63907e25"
-    },
-    {
-      "id": "pack-git-branching",
-      "version": "1.0.0",
-      "description": "Flux de travail sur les branches, les merges et les integrations.",
-      "manifestPath": "extensions/pack-git-branching/manifest.json",
-      "sha256": "b45570b9e6e8bfa34821881457f9fc53fac0b7e28086999a763f557c3064b8fa"
-    },
-    {
-      "id": "pack-code-review-checklist",
-      "version": "1.0.0",
-      "description": "Checklist texte pour relire un diff avant validation ou integration.",
-      "manifestPath": "extensions/pack-code-review-checklist/manifest.json",
-      "sha256": "402b88e9ebc02d8294c3287a675b62616507c463bacd47b97cec0f48ec0be8e2"
-    },
-    {
-      "id": "pack-api-cheatsheet",
-      "version": "1.0.0",
-      "description": "Reference des methodes HTTP, en-tetes et patterns d appel courants.",
-      "manifestPath": "extensions/pack-api-cheatsheet/manifest.json",
-      "sha256": "02d77bf28c4db00612cca42bf0c52dc0d44ba1bfacf1b70527d368a73ecfb802"
-    },
-    {
-      "id": "gole-quick-start",
-      "version": "1.0.0",
-      "description": "Premiers pas avec Gole : workspace, fournisseur et premiere demande.",
-      "manifestPath": "extensions/gole-quick-start/manifest.json",
-      "sha256": "33f49bc00fa00e68a8134b6ad7e3757e3b78fececc4db4ce588e1bf2dcd4784d"
-    },
-    {
-      "id": "gole-approvals",
-      "version": "1.0.0",
-      "description": "Comprendre les demandes d approbation et le mode de confiance de Gole.",
-      "manifestPath": "extensions/gole-approvals/manifest.json",
-      "sha256": "f9222322bb3bb29096957c4184fe7a0dbdcdb58afc708cacb81b8f0bf0bf244d"
-    },
-    {
-      "id": "gole-sessions",
-      "version": "1.0.0",
-      "description": "Gérer les sessions Gole, le contexte et la reprise apres interruption.",
-      "manifestPath": "extensions/gole-sessions/manifest.json",
-      "sha256": "239beca5b9d11e82aedd025b69ea3992f822acbb20b14ce60eeb071f4a696017"
-    },
-    {
-      "id": "gole-tools-and-mcp",
-      "version": "1.0.0",
-      "description": "Outils, sous-agents et serveurs MCP utilisables par Gole.",
-      "manifestPath": "extensions/gole-tools-and-mcp/manifest.json",
-      "sha256": "11b44c57f6159de21bdafedaad8dbc4415908f4a5f771dc244971a2427370bed"
-    },
-    {
-      "id": "gole-prompts",
-      "version": "1.0.0",
-      "description": "Modèles de consigne pour des demandes Gole claires et sûres.",
-      "manifestPath": "extensions/gole-prompts/manifest.json",
-      "sha256": "4de801a67e302339b2e4ef5ffa483f9c86e8a79179f419c104000fa8fb848a3a"
-    },
-    {
-      "id": "workflow-terminal",
-      "version": "1.0.0",
-      "description": "Circuits de terminal pour devoir, tester et depanner un workspace.",
-      "manifestPath": "extensions/workflow-terminal/manifest.json",
-      "sha256": "c67ab25be9b6afb6080ea9e57313ccfdd3e15db49ff88d8d4f80a778838ced79"
-    },
-    {
-      "id": "workflow-debugging",
-      "version": "1.0.0",
-      "description": "Circulaire de debogage depuis le diagnostic jusqu a la regression.",
-      "manifestPath": "extensions/workflow-debugging/manifest.json",
-      "sha256": "d594f4116ae410df2603b162e37f27a25587de7daec14b128baa00ad2b2deaec"
-    },
-    {
-      "id": "workflow-tasks",
-      "version": "1.0.0",
-      "description": "Circulaire de taches depuis la configuration jusqu a la execution.",
-      "manifestPath": "extensions/workflow-tasks/manifest.json",
-      "sha256": "b7d95681c634de7afb807e9d1358f30fba4acc80cb115030b21de48308a2ea09"
-    },
-    {
-      "id": "workflow-search",
-      "version": "1.0.0",
-      "description": "Circulaire de recherche de fichiers et de contenu dans le workspace.",
-      "manifestPath": "extensions/workflow-search/manifest.json",
-      "sha256": "2b930b9ae1b72de515cdd2c8687b41ba15e5890592aad663a37ffeff51832e1b"
-    },
-    {
-      "id": "workflow-settings-and-trust",
-      "version": "1.0.0",
-      "description": "Regler Cami et comprendre la confiance et les donnees utilisateur.",
-      "manifestPath": "extensions/workflow-settings-and-trust/manifest.json",
-      "sha256": "495e3d9838bf84f6d4d268ab8cbc151366121d3025c430e9da41595c4a8aab62"
     }
   ]
 }

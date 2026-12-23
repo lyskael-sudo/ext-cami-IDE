@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>lang-prisma</title>
-  <rect width="64" height="64" rx="12" fill="#16193b"/>
-  <path d="M21 20 L11 32 L21 44" fill="none" stroke="#cecfde" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43 20 L53 32 L43 44" fill="none" stroke="#cecfde" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 16 L28 48" fill="none" stroke="#404ce7" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1b2b4f"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#2d79a8" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="translate(8 8) scale(2)">
+    <path d="M21.8068 18.2848L13.5528.7565c-.207-.4382-.639-.7273-1.1286-.7541-.5023-.0293-.9523.213-1.2062.6253L2.266 15.1271c-.2773.4518-.2718 1.0091.0158 1.4555l4.3759 6.7786c.2608.4046.7127.6388 1.1823.6388.1332 0 .267-.0188.3987-.0577l12.7019-3.7568c.3891-.1151.7072-.3904.8737-.7553s.1633-.7828-.0075-1.1454zm-1.8481.7519L9.1814 22.2242c-.3292.0975-.6448-.1873-.5756-.5194l3.8501-18.4386c.072-.3448.5486-.3996.699-.0803l7.1288 15.138c.1344.2856-.019.6224-.325.7128z" fill="#ffffff"/>
+  </g>
 </svg>

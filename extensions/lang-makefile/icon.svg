@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>lang-makefile</title>
-  <rect width="64" height="64" rx="12" fill="#163b28"/>
-  <path d="M21 20 L11 32 L21 44" fill="none" stroke="#ceded6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43 20 L53 32 L43 44" fill="none" stroke="#ceded6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 16 L28 48" fill="none" stroke="#40e78e" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1b2b3b"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#6d8086" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="32" y="39" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="0.5">MK</text>
 </svg>

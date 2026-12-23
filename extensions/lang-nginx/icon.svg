@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>lang-nginx</title>
-  <rect width="64" height="64" rx="12" fill="#3b1619"/>
-  <path d="M21 20 L11 32 L21 44" fill="none" stroke="#dececf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43 20 L53 32 L43 44" fill="none" stroke="#dececf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 16 L28 48" fill="none" stroke="#e7404c" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1b2b3b"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#009639" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="translate(8 8) scale(2)">
+    <path d="M12 0L1.605 6v12L12 24l10.395-6V6L12 0zm6 16.59c0 .705-.646 1.29-1.529 1.29-.631 0-1.351-.255-1.801-.81l-6-7.141v6.66c0 .721-.57 1.29-1.274 1.29H7.32c-.721 0-1.29-.6-1.29-1.29V7.41c0-.705.63-1.29 1.5-1.29.646 0 1.38.255 1.83.81l5.97 7.141V7.41c0-.721.6-1.29 1.29-1.29h.075c.72 0 1.29.6 1.29 1.29v9.18H18z" fill="#ffffff"/>
+  </g>
 </svg>

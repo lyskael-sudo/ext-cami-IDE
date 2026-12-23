@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>theme-everforest</title>
-  <rect width="64" height="64" rx="12" fill="#253b16"/>
-  <rect x="11" y="12" width="19" height="19" rx="4" fill="#2d3532"/>
-  <rect x="34" y="12" width="19" height="19" rx="4" fill="#d3c0aa"/>
-  <rect x="11" y="35" width="19" height="19" rx="4" fill="#7a8478"/>
-  <rect x="34" y="35" width="19" height="19" rx="4" fill="#7ea982"/>
-</svg>

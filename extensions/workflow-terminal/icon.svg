@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>workflow-terminal</title>
-  <rect width="64" height="64" rx="12" fill="#3b3616"/>
-  <rect x="12" y="14" width="40" height="32" rx="10" fill="none" stroke="#dedcce" stroke-width="3"/>
-  <circle cx="24" cy="26" r="4" fill="#e7ce40"/>
-  <circle cx="40" cy="26" r="4" fill="#e7ce40"/>
-  <path d="M24 38 Q32 44 40 38" fill="none" stroke="#dedcce" stroke-width="3" stroke-linecap="round"/>
-  <rect x="26" y="46" width="12" height="4" rx="2" fill="#e7ce40"/>
-</svg>

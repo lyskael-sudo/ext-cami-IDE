@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>lang-elixir</title>
-  <rect width="64" height="64" rx="12" fill="#1d163b"/>
-  <path d="M21 20 L11 32 L21 44" fill="none" stroke="#d1cede" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43 20 L53 32 L43 44" fill="none" stroke="#d1cede" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 16 L28 48" fill="none" stroke="#5f40e7" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#2b1838"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="translate(8 8) scale(2)">
+    <path d="M19.793 16.575c0 3.752-2.927 7.426-7.743 7.426-5.249 0-7.843-3.71-7.843-8.29 0-5.21 3.892-12.952 8-15.647a.397.397 0 0 1 .61.371 9.716 9.716 0 0 0 1.694 6.518c.522.795 1.092 1.478 1.763 2.352.94 1.227 1.637 1.906 2.644 3.842l.015.028a7.107 7.107 0 0 1 .86 3.4z" fill="#ffffff"/>
+  </g>
 </svg>

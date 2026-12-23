@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>pack-keyboard-shortcuts</title>
-  <rect width="64" height="64" rx="12" fill="#233b16"/>
-  <rect x="12" y="12" width="18" height="18" rx="4" fill="#78e740"/>
-  <rect x="34" y="12" width="18" height="18" rx="4" fill="#d3dece" opacity="0.82"/>
-  <rect x="12" y="34" width="18" height="18" rx="4" fill="#d3dece" opacity="0.62"/>
-  <rect x="34" y="34" width="18" height="18" rx="4" fill="#78e740" opacity="0.88"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1f2937"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="32" y="39" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="24" letter-spacing="0.5">KS</text>
 </svg>

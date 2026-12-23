@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>theme-solarized-light</title>
-  <rect width="64" height="64" rx="12" fill="#3b2816"/>
-  <rect x="11" y="12" width="19" height="19" rx="4" fill="#fdf6e3"/>
-  <rect x="34" y="12" width="19" height="19" rx="4" fill="#657b83"/>
-  <rect x="11" y="35" width="19" height="19" rx="4" fill="#93a1a1"/>
-  <rect x="34" y="35" width="19" height="19" rx="4" fill="#859900"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#fdf6e3"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#268bd2" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="10" y="10" width="20" height="20" rx="4" fill="#eee8d5"/>
+  <rect x="34" y="10" width="20" height="20" rx="4" fill="#657b83" opacity="0.92"/>
+  <rect x="10" y="34" width="20" height="20" rx="4" fill="#268bd2"/>
+  <rect x="34" y="34" width="20" height="20" rx="4" fill="#d3d7cf"/>
 </svg>

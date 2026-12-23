@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>theme-amber</title>
-  <rect width="64" height="64" rx="12" fill="#3b162a"/>
-  <rect x="11" y="12" width="19" height="19" rx="4" fill="#1a120b"/>
-  <rect x="34" y="12" width="19" height="19" rx="4" fill="#ffb86c"/>
-  <rect x="11" y="35" width="19" height="19" rx="4" fill="#8a6a4a"/>
-  <rect x="34" y="35" width="19" height="19" rx="4" fill="#ffaf00"/>
-</svg>

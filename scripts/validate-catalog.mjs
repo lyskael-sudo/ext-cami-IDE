@@ -241,14 +241,15 @@ if (!fs.existsSync(registryPath)) {
 const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'))
 check(registry.version === 1, 'registry.version vaut 1')
 check(Array.isArray(registry.extensions), 'registry.extensions est un tableau')
-check(registry.extensions.length === 90, `registry contient exactement 90 entrees (trouve ${registry.extensions?.length ?? 0})`)
+check(registry.extensions.length === 46, `registry contient exactement 46 entrees (trouve ${registry.extensions?.length ?? 0})`)
 
 const ids = new Set()
 const seenPaths = new Set()
+const iconHashes = new Set()
 const dirs = fs.existsSync(extensionsRoot)
   ? fs.readdirSync(extensionsRoot, { withFileTypes: true }).filter((entry) => entry.isDirectory()).map((entry) => entry.name)
   : []
-check(dirs.length === 90, `extensions/ contient exactement 90 dossiers (trouve ${dirs.length})`)
+check(dirs.length === 46, `extensions/ contient exactement 46 dossiers (trouve ${dirs.length})`)
 
 for (const entry of registry.extensions ?? []) {
   const label = `registry/${entry?.id ?? '?'}`
@@ -320,6 +321,10 @@ for (const entry of registry.extensions ?? []) {
   check(!/<image/i.test(icon), `${label}: icone sans image externe`)
   check(!/href|xlink:href|@import|url\(/i.test(icon), `${label}: icone sans reference externe`)
   check(icon.trimStart().startsWith('<svg') && icon.trimEnd().endsWith('</svg>'), `${label}: icone SVG structuree`)
+  const iconSha = crypto.createHash('sha256').update(icon).digest('hex')
+  check(!iconHashes.has(iconSha), `${label}: icone distincte`)
+  iconHashes.add(iconSha)
+  check(!/<\/>/.test(icon), `${label}: icone sans markeur generique </>`)
 }
 
 const registryIds = new Set((registry.extensions ?? []).map((entry) => entry?.id).filter(Boolean))
@@ -333,10 +338,10 @@ const packs = (registry.extensions ?? []).filter((entry) => entry?.id.startsWith
 const workflows = (registry.extensions ?? []).filter(
   (entry) => entry?.id.startsWith('gole-') || entry?.id.startsWith('workflow-')
 )
-check(themes.length === 25, `repartition: 25 themes (trouve ${themes.length})`)
+check(themes.length === 8, `repartition: 8 themes (trouve ${themes.length})`)
 check(languages.length === 35, `repartition: 35 langages (trouve ${languages.length})`)
-check(packs.length === 20, `repartition: 20 packs (trouve ${packs.length})`)
-check(workflows.length === 10, `repartition: 10 packs Gole/workflow (trouve ${workflows.length})`)
+check(packs.length === 3, `repartition: 3 packs (trouve ${packs.length})`)
+check(workflows.length === 0, `repartition: 0 packs Gole/workflow (trouve ${workflows.length})`)
 
 if (failures.length > 0) {
   console.error(`Validation ECHOUEE : ${failures.length} probleme(s).`)
@@ -346,9 +351,7 @@ if (failures.length > 0) {
 
 console.log('Validation OK')
 console.log(`  ${checks.length} verifications assidues`)
-console.log('  90 extensions declaratifs (manifest.json + icon.svg uniquement)')
-console.log('  25 themes Monaco, 35 configurations de langages, 20 packs, 10 packs Gole/workflow')
-console.log('  90 SHA-256 de manifest.json verifies')
-console.log('')
-console.log('Commande Git ready :')
-console.log('  cd /home/x/Plinth/ext-cami-IDE && git add . && git commit -m "feat: catalogue de 90 extensions Cami" && git push')
+console.log('  46 extensions declaratives (manifest.json + icon.svg uniquement)')
+console.log('  8 themes Monaco, 35 configurations de langages, 3 packs, 0 packs Gole/workflow')
+console.log('  46 SHA-256 de manifest.json verifies')
+console.log('  icones uniques et sans marqueur generique </>')

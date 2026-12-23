@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>pack-sql-quick-ref</title>
-  <rect width="64" height="64" rx="12" fill="#3b2216"/>
-  <rect x="12" y="12" width="18" height="18" rx="4" fill="#e77540"/>
-  <rect x="34" y="12" width="18" height="18" rx="4" fill="#ded3ce" opacity="0.82"/>
-  <rect x="12" y="34" width="18" height="18" rx="4" fill="#ded3ce" opacity="0.62"/>
-  <rect x="34" y="34" width="18" height="18" rx="4" fill="#e77540" opacity="0.88"/>
-</svg>

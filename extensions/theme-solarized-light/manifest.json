@@ -1,0 +1,112 @@
+{
+  "id": "theme-solarized-light",
+  "name": "Solarized Light",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Thème Solarized Light pour Monaco, base vs, avec crème clair et contrastes maîtrisés.",
+  "contributes": {
+    "themes": [
+      {
+        "id": "solarized-light",
+        "label": "Solarized Light",
+        "base": "vs",
+        "colors": {
+          "editor.background": "#fdf6e3",
+          "editor.foreground": "#657b83",
+          "editorLineNumber.foreground": "#93a1a1",
+          "editorLineNumber.activeForeground": "#657b83",
+          "editorCursor.foreground": "#268bd2",
+          "editor.selectionBackground": "#d3d7cf",
+          "editor.inactiveSelectionBackground": "#d3d7cf",
+          "editor.lineHighlightBackground": "#f5efdb",
+          "editorWidget.background": "#eee8d5",
+          "editorWidget.border": "#93a1a1",
+          "editorGutter.background": "#fdf6e3",
+          "sideBar.background": "#eee8d5",
+          "sideBar.foreground": "#657b83",
+          "activityBar.background": "#eee8d5",
+          "activityBar.foreground": "#657b83",
+          "activityBarBadge.background": "#268bd2",
+          "activityBarBadge.foreground": "#fdf6e3",
+          "tab.activeBackground": "#fdf6e3",
+          "tab.inactiveBackground": "#eee8d5",
+          "editorGroupHeader.tabsBackground": "#eee8d5",
+          "panel.background": "#eee8d5",
+          "panel.border": "#93a1a1",
+          "terminal.background": "#fdf6e3",
+          "terminal.foreground": "#657b83",
+          "focusBorder": "#268bd2",
+          "contrastBorder": "#93a1a1",
+          "editorIndentGuide.background": "#93a1a1",
+          "editorLineHighlight.background": "#f5efdb",
+          "scrollbarSlider.background": "#93a1a1",
+          "scrollbarSlider.hoverBackground": "#93a1a1",
+          "scrollbarSlider.activeBackground": "#268bd2"
+        },
+        "rules": [
+          {
+            "token": "comment",
+            "foreground": "#93a1a1",
+            "fontStyle": "italic"
+          },
+          {
+            "token": "keyword",
+            "foreground": "#859900"
+          },
+          {
+            "token": "keyword.control",
+            "foreground": "#859900"
+          },
+          {
+            "token": "string",
+            "foreground": "#2aa198"
+          },
+          {
+            "token": "number",
+            "foreground": "#d33682"
+          },
+          {
+            "token": "type",
+            "foreground": "#b58900"
+          },
+          {
+            "token": "function",
+            "foreground": "#268bd2"
+          },
+          {
+            "token": "variable",
+            "foreground": "#657b83"
+          },
+          {
+            "token": "constant",
+            "foreground": "#cb4b16"
+          },
+          {
+            "token": "operator",
+            "foreground": "#cb4b16"
+          },
+          {
+            "token": "delimiter",
+            "foreground": "#657b83"
+          },
+          {
+            "token": "tag",
+            "foreground": "#859900"
+          },
+          {
+            "token": "attribute",
+            "foreground": "#b58900"
+          },
+          {
+            "token": "property",
+            "foreground": "#268bd2"
+          },
+          {
+            "token": "regex",
+            "foreground": "#2aa198"
+          }
+        ]
+      }
+    ]
+  }
+}

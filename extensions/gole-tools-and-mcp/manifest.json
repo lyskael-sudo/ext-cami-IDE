@@ -1,0 +1,35 @@
+{
+  "id": "gole-tools-and-mcp",
+  "name": "Gole Tools and MCP",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Outils, sous-agents et serveurs MCP utilisables par Gole.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-gole-tools",
+        "title": "Gole Tools and MCP: Gole",
+        "action": "show-gole"
+      },
+      {
+        "id": "cmd-gole-debug",
+        "title": "Gole Tools and MCP: Debogage",
+        "action": "show-debug"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-gole-tools",
+        "title": "Gole Tools and MCP Menu: Gole",
+        "command": "cmd-gole-tools"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-gole-tools-and-mcp",
+        "title": "Gole Tools and MCP",
+        "content": "GOLE TOOLS AND MCP\n\nCategories\n  Fichiers : lecture, ecriture, renommage, suppression.\n  Terminal : commandes shell avec droits utilisateur.\n  Navigation : explorer, rechercher, ouvrir des vues.\n  Sous-agents : taches paralleles avec approval.\n  MCP : serveurs configures par le workspace ou l utilisateur.\n\nApproval\n  Chaque action sensible est proposee.\n  L utilisateur peut refuser ou arreter.\n  Les resultats restent visibles dans Cami.\n\nMCP\n  Un serveur MCP peut lancer des outils externes.\n  Il faut le faire confiance comme un script local.\n  Cami n execute pas de code d extension."
+      }
+    ]
+  }
+}

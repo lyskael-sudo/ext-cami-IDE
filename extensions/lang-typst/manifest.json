@@ -1,0 +1,63 @@
+{
+  "id": "lang-typst",
+  "name": "Typst",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Typst pour .typ : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "typst",
+        "extensions": [
+          ".typ"
+        ],
+        "aliases": [
+          "Typst"
+        ],
+        "keywords": [
+          "let",
+          "show",
+          "set",
+          "import",
+          "include",
+          "if",
+          "else",
+          "for",
+          "while",
+          "return",
+          "break",
+          "continue",
+          "align",
+          "text",
+          "heading",
+          "paragraph",
+          "figure",
+          "table",
+          "strong",
+          "emph",
+          "ref",
+          "cite"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

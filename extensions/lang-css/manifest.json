@@ -1,0 +1,75 @@
+{
+  "id": "lang-css",
+  "name": "CSS",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage CSS pour .css, .pcss, .postcss : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "css",
+        "extensions": [
+          ".css",
+          ".pcss",
+          ".postcss"
+        ],
+        "aliases": [
+          "CSS",
+          "PCSS",
+          "PostCSS"
+        ],
+        "keywords": [
+          "color",
+          "background",
+          "margin",
+          "padding",
+          "font",
+          "display",
+          "flex",
+          "grid",
+          "border",
+          "width",
+          "height",
+          "position",
+          "absolute",
+          "relative",
+          "none",
+          "auto",
+          "block",
+          "inline",
+          "solid",
+          "dashed",
+          "hidden",
+          "transform",
+          "transition",
+          "animation",
+          "justify",
+          "align",
+          "gap",
+          "overflow",
+          "z-index",
+          "calc",
+          "var"
+        ],
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "lang-lua",
+  "name": "Lua",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Lua pour .lua : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "lua",
+        "extensions": [
+          ".lua"
+        ],
+        "aliases": [
+          "Lua"
+        ],
+        "keywords": [
+          "local",
+          "function",
+          "end",
+          "if",
+          "then",
+          "else",
+          "elseif",
+          "for",
+          "while",
+          "do",
+          "return",
+          "break",
+          "repeat",
+          "until",
+          "and",
+          "or",
+          "not",
+          "true",
+          "false",
+          "nil",
+          "in",
+          "goto",
+          "require",
+          "table",
+          "string",
+          "math",
+          "io",
+          "os"
+        ],
+        "lineComment": "--",
+        "blockComment": [
+          "--[[",
+          "--]]"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

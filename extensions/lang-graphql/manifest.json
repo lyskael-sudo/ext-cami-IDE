@@ -1,0 +1,59 @@
+{
+  "id": "lang-graphql",
+  "name": "GraphQL",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage GraphQL pour .graphql, .gql : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "graphql",
+        "extensions": [
+          ".graphql",
+          ".gql"
+        ],
+        "aliases": [
+          "GraphQL",
+          "GQL"
+        ],
+        "keywords": [
+          "query",
+          "mutation",
+          "subscription",
+          "type",
+          "input",
+          "enum",
+          "schema",
+          "resolver",
+          "fragment",
+          "on",
+          "interface",
+          "union",
+          "scalar",
+          "directive",
+          "extend",
+          "implements",
+          "union",
+          "true",
+          "false",
+          "null"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

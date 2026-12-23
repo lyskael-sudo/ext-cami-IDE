@@ -1,0 +1,112 @@
+{
+  "id": "theme-lavender",
+  "name": "Lavender",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Thème Lavender pour Monaco, base vs-dark, avec violet pâle et bleu clair.",
+  "contributes": {
+    "themes": [
+      {
+        "id": "lavender",
+        "label": "Lavender",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#2a2233",
+          "editor.foreground": "#e6e6fa",
+          "editorLineNumber.foreground": "#7a6b8a",
+          "editorLineNumber.activeForeground": "#e6e6fa",
+          "editorCursor.foreground": "#82aaff",
+          "editor.selectionBackground": "#3d3248",
+          "editor.inactiveSelectionBackground": "#3d3248",
+          "editor.lineHighlightBackground": "#31293b",
+          "editorWidget.background": "#332a40",
+          "editorWidget.border": "#4d3f5c",
+          "editorGutter.background": "#2a2233",
+          "sideBar.background": "#332a40",
+          "sideBar.foreground": "#e6e6fa",
+          "activityBar.background": "#332a40",
+          "activityBar.foreground": "#e6e6fa",
+          "activityBarBadge.background": "#82aaff",
+          "activityBarBadge.foreground": "#2a2233",
+          "tab.activeBackground": "#2a2233",
+          "tab.inactiveBackground": "#332a40",
+          "editorGroupHeader.tabsBackground": "#332a40",
+          "panel.background": "#332a40",
+          "panel.border": "#4d3f5c",
+          "terminal.background": "#2a2233",
+          "terminal.foreground": "#e6e6fa",
+          "focusBorder": "#82aaff",
+          "contrastBorder": "#4d3f5c",
+          "editorIndentGuide.background": "#4d3f5c",
+          "editorLineHighlight.background": "#31293b",
+          "scrollbarSlider.background": "#4d3f5c",
+          "scrollbarSlider.hoverBackground": "#7a6b8a",
+          "scrollbarSlider.activeBackground": "#82aaff"
+        },
+        "rules": [
+          {
+            "token": "comment",
+            "foreground": "#7a6b8a",
+            "fontStyle": "italic"
+          },
+          {
+            "token": "keyword",
+            "foreground": "#c792ea"
+          },
+          {
+            "token": "keyword.control",
+            "foreground": "#c792ea"
+          },
+          {
+            "token": "string",
+            "foreground": "#7fd1ae"
+          },
+          {
+            "token": "number",
+            "foreground": "#f78c6c"
+          },
+          {
+            "token": "type",
+            "foreground": "#82aaff"
+          },
+          {
+            "token": "function",
+            "foreground": "#89ddff"
+          },
+          {
+            "token": "variable",
+            "foreground": "#e6e6fa"
+          },
+          {
+            "token": "constant",
+            "foreground": "#ffcb6b"
+          },
+          {
+            "token": "operator",
+            "foreground": "#c792ea"
+          },
+          {
+            "token": "delimiter",
+            "foreground": "#e6e6fa"
+          },
+          {
+            "token": "tag",
+            "foreground": "#c792ea"
+          },
+          {
+            "token": "attribute",
+            "foreground": "#82aaff"
+          },
+          {
+            "token": "property",
+            "foreground": "#89ddff"
+          },
+          {
+            "token": "regex",
+            "foreground": "#7fd1ae"
+          }
+        ]
+      }
+    ]
+  }
+}

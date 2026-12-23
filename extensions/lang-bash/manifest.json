@@ -1,0 +1,67 @@
+{
+  "id": "lang-bash",
+  "name": "Bash / Shell",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Bash / Shell pour .sh, .bash : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "bash",
+        "extensions": [
+          ".sh",
+          ".bash"
+        ],
+        "aliases": [
+          "Bash",
+          "Shell",
+          "Shell Script"
+        ],
+        "keywords": [
+          "if",
+          "then",
+          "else",
+          "elif",
+          "fi",
+          "for",
+          "while",
+          "do",
+          "done",
+          "case",
+          "esac",
+          "function",
+          "return",
+          "exit",
+          "local",
+          "export",
+          "source",
+          "alias",
+          "cd",
+          "echo",
+          "test",
+          "true",
+          "false",
+          "in",
+          "in",
+          "do",
+          "done"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

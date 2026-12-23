@@ -1,0 +1,51 @@
+{
+  "id": "lang-ini",
+  "name": "INI",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage INI pour .ini, .cfg : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "ini",
+        "extensions": [
+          ".ini",
+          ".cfg"
+        ],
+        "aliases": [
+          "INI",
+          "Configuration"
+        ],
+        "keywords": [
+          "true",
+          "false",
+          "yes",
+          "no",
+          "on",
+          "off",
+          "auto",
+          "enabled",
+          "disabled",
+          "default",
+          "global",
+          "local"
+        ],
+        "lineComment": ";",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

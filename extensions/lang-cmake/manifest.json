@@ -1,0 +1,66 @@
+{
+  "id": "lang-cmake",
+  "name": "CMake",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage CMake pour .cmake, .cmake.in : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "cmake",
+        "extensions": [
+          ".cmake",
+          ".cmake.in"
+        ],
+        "aliases": [
+          "CMake",
+          "CMakeLists"
+        ],
+        "keywords": [
+          "project",
+          "add_executable",
+          "add_library",
+          "target_include_directories",
+          "target_link_libraries",
+          "set",
+          "if",
+          "else",
+          "elseif",
+          "endif",
+          "foreach",
+          "endforeach",
+          "function",
+          "endfunction",
+          "message",
+          "find_package",
+          "include",
+          "option",
+          "define",
+          "add_definitions",
+          "add_compile_options",
+          "add_test",
+          "enable_testing"
+        ],
+        "lineComment": "#",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

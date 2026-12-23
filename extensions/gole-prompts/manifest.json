@@ -1,0 +1,35 @@
+{
+  "id": "gole-prompts",
+  "name": "Gole Prompts",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Modèles de consigne pour des demandes Gole claires et sûres.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-gole-prompts",
+        "title": "Gole Prompts: Gole",
+        "action": "show-gole"
+      },
+      {
+        "id": "cmd-gole-settings",
+        "title": "Gole Prompts: Reglages",
+        "action": "open-settings"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-gole-prompts",
+        "title": "Gole Prompts Menu: Gole",
+        "command": "cmd-gole-prompts"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-gole-prompts",
+        "title": "Gole Prompts",
+        "content": "GOLE PROMPTS\n\nStructure\n  Objectif : que doit etre produit ?\n  Perimetre : quels fichiers ou dossiers ?\n  Contraintes : style, tests, limites.\n  Verification : comment s assurer du resultat ?\n\nExemple\n  Ajoutez une validation de formulaire dans le module designe.\n  N modifiez pas les autres fichiers.\n  Ajoutez un test pour le cas vide.\n  Lancez les tests pertinents apres le changement.\n\nLimites\n  Gole peut lire et modifier des fichiers avec vos droits.\n  N envoyez pas d informations sensibles inutilement.\n  Utilisez un workspace de confiance."
+      }
+    ]
+  }
+}

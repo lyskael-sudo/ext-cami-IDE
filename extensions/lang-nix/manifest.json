@@ -1,0 +1,63 @@
+{
+  "id": "lang-nix",
+  "name": "Nix",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Nix pour .nix : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "nix",
+        "extensions": [
+          ".nix"
+        ],
+        "aliases": [
+          "Nix"
+        ],
+        "keywords": [
+          "let",
+          "in",
+          "with",
+          "rec",
+          "if",
+          "then",
+          "else",
+          "inherit",
+          "assert",
+          "using",
+          "builtins",
+          "true",
+          "false",
+          "null",
+          "throw",
+          "abort",
+          "map",
+          "filter",
+          "foldl",
+          "mapAttrs",
+          "optional",
+          "optionalElse"
+        ],
+        "lineComment": "#",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

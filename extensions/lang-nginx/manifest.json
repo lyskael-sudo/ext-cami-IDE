@@ -1,0 +1,64 @@
+{
+  "id": "lang-nginx",
+  "name": "Nginx",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Nginx pour .nginx, .conf : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "nginx",
+        "extensions": [
+          ".nginx",
+          ".conf"
+        ],
+        "aliases": [
+          "Nginx",
+          "NGINX",
+          "Web Server Config"
+        ],
+        "keywords": [
+          "server",
+          "location",
+          "upstream",
+          "root",
+          "index",
+          "listen",
+          "server_name",
+          "return",
+          "rewrite",
+          "if",
+          "else",
+          "http",
+          "events",
+          "worker_processes",
+          "worker_connections",
+          "include",
+          "try_files",
+          "proxy_pass",
+          "fastcgi_pass",
+          "set",
+          "global",
+          "keepalive",
+          "gzip",
+          "ssl"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

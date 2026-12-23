@@ -1,0 +1,44 @@
+{
+  "id": "lang-json",
+  "name": "JSON",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage JSON pour .json, .jsonc, .jsonl : mots-clés et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "json",
+        "extensions": [
+          ".json",
+          ".jsonc",
+          ".jsonl"
+        ],
+        "aliases": [
+          "JSON",
+          "JSONC",
+          "JSON Lines"
+        ],
+        "keywords": [
+          "true",
+          "false",
+          "null",
+          "undefined"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

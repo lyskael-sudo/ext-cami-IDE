@@ -1,0 +1,71 @@
+{
+  "id": "lang-elixir",
+  "name": "Elixir",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Elixir pour .ex, .exs, .eex : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "elixir",
+        "extensions": [
+          ".ex",
+          ".exs",
+          ".eex"
+        ],
+        "aliases": [
+          "Elixir",
+          "EEx"
+        ],
+        "keywords": [
+          "def",
+          "defp",
+          "defmodule",
+          "defmacro",
+          "defstruct",
+          "end",
+          "do",
+          "fn",
+          "case",
+          "cond",
+          "if",
+          "else",
+          "for",
+          "with",
+          "use",
+          "import",
+          "alias",
+          "require",
+          "when",
+          "and",
+          "or",
+          "not",
+          "true",
+          "false",
+          "nil",
+          "after",
+          "catch",
+          "raise",
+          "throw",
+          "try",
+          "rescue"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

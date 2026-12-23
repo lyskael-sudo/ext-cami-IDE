@@ -1,0 +1,67 @@
+{
+  "id": "lang-hcl",
+  "name": "HCL / Terraform",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage HCL / Terraform pour .tf, .tfvars, .hcl : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "hcl",
+        "extensions": [
+          ".tf",
+          ".tfvars",
+          ".hcl"
+        ],
+        "aliases": [
+          "HCL",
+          "Terraform",
+          "Terraform HCL"
+        ],
+        "keywords": [
+          "resource",
+          "data",
+          "variable",
+          "output",
+          "module",
+          "provider",
+          "locals",
+          "terraform",
+          "for",
+          "in",
+          "if",
+          "true",
+          "false",
+          "null",
+          "dynamic",
+          "lifecycle",
+          "depends_on",
+          "count",
+          "for_each",
+          "sensitive",
+          "validation",
+          "precondition"
+        ],
+        "lineComment": "#",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

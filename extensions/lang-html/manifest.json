@@ -1,0 +1,79 @@
+{
+  "id": "lang-html",
+  "name": "HTML",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage HTML pour .html, .htm, .xhtml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "html",
+        "extensions": [
+          ".html",
+          ".htm",
+          ".xhtml"
+        ],
+        "aliases": [
+          "HTML",
+          "HTML5"
+        ],
+        "keywords": [
+          "html",
+          "head",
+          "body",
+          "div",
+          "span",
+          "section",
+          "article",
+          "aside",
+          "header",
+          "footer",
+          "nav",
+          "main",
+          "form",
+          "input",
+          "button",
+          "a",
+          "img",
+          "ul",
+          "ol",
+          "li",
+          "table",
+          "tr",
+          "td",
+          "th",
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "doctype",
+          "meta",
+          "link",
+          "script",
+          "style",
+          "title"
+        ],
+        "blockComment": [
+          "<!--",
+          "-->"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lang-toml",
+  "name": "TOML",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage TOML pour .toml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "toml",
+        "extensions": [
+          ".toml"
+        ],
+        "aliases": [
+          "TOML"
+        ],
+        "keywords": [
+          "true",
+          "false",
+          "dot",
+          "table",
+          "array",
+          "inline",
+          "date",
+          "time",
+          "datetime",
+          "local",
+          "offset",
+          "nan",
+          "inf"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pack-workspace-trust",
+  "name": "Workspace Trust Guide",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Comprendre la confiance du workspace et les limites du mode restreint.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-trust-settings",
+        "title": "Workspace Trust Guide: Reglages",
+        "action": "open-settings"
+      },
+      {
+        "id": "cmd-trust-explorer",
+        "title": "Workspace Trust Guide: Explorateur",
+        "action": "show-explorer"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-trust-settings",
+        "title": "Workspace Trust Guide Menu: Reglages",
+        "command": "cmd-trust-settings"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-workspace-trust",
+        "title": "Workspace Trust Guide",
+        "content": "WORKSPACE TRUST GUIDE\n\nPourquoi\n  Un workspace peut contenir des scripts et des configurations.\n  Cami ne peut pas savoir si leur contenu est fiable.\n\nWorkspace approuve\n  Vous pouvez utiliser le terminal, les taches, le debogueur et Gole.\n\nWorkspace non approuve\n  L edition reste possible en lecture seule pour les outils.\n  Aucune tache, aucun terminal et aucun outil Gole autorise.\n\nDecision\n  Approuvez uniquement les projets de laquelle vous faites confiance.\n  La decision est memorisee par chemin de workspace.\n\nLimites\n  La confiance ne rend pas neutre le contenu du projet.\n  Un code d extension n est pas execute par Cami.\n  Les taches et les outils configures peuvent quand meme lancer des processus."
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lang-markdown",
+  "name": "Markdown",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Markdown pour .md, .markdown, .mdx : mots-clés et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "markdown",
+        "extensions": [
+          ".md",
+          ".markdown",
+          ".mdx"
+        ],
+        "aliases": [
+          "Markdown",
+          "MD",
+          "MDX"
+        ],
+        "keywords": [
+          "TODO",
+          "FIXME",
+          "NOTE",
+          "WARNING",
+          "TIP",
+          "IMPORTANT",
+          "EXAMPLE",
+          "CAUTION",
+          "SUMMARY",
+          "CONTENTS"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

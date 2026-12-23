@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>theme-nord</title>
+  <rect width="64" height="64" rx="12" fill="#2c163b"/>
+  <rect x="11" y="12" width="19" height="19" rx="4" fill="#2e3440"/>
+  <rect x="34" y="12" width="19" height="19" rx="4" fill="#d8dee9"/>
+  <rect x="11" y="35" width="19" height="19" rx="4" fill="#616e88"/>
+  <rect x="34" y="35" width="19" height="19" rx="4" fill="#81a1c1"/>
+</svg>

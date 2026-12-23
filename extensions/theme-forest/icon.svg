@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>theme-forest</title>
+  <rect width="64" height="64" rx="12" fill="#3b1620"/>
+  <rect x="11" y="12" width="19" height="19" rx="4" fill="#1b2a1f"/>
+  <rect x="34" y="12" width="19" height="19" rx="4" fill="#d8e0d0"/>
+  <rect x="11" y="35" width="19" height="19" rx="4" fill="#6b7f6b"/>
+  <rect x="34" y="35" width="19" height="19" rx="4" fill="#99c378"/>
+</svg>

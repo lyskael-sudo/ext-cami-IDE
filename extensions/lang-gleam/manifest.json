@@ -1,0 +1,68 @@
+{
+  "id": "lang-gleam",
+  "name": "Gleam",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Gleam pour .gleam : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "gleam",
+        "extensions": [
+          ".gleam"
+        ],
+        "aliases": [
+          "Gleam"
+        ],
+        "keywords": [
+          "pub",
+          "fn",
+          "const",
+          "let",
+          "if",
+          "case",
+          "else",
+          "for",
+          "while",
+          "use",
+          "import",
+          "type",
+          "alias",
+          "opaque",
+          "module",
+          "true",
+          "false",
+          "nil",
+          "try",
+          "ok",
+          "error",
+          "with",
+          "and",
+          "or",
+          "not",
+          "option",
+          "result"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

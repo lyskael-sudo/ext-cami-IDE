@@ -1,0 +1,45 @@
+{
+  "id": "pack-git-cheat-sheet",
+  "name": "Git Cheat Sheet",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Reference texte de commandes Git pour le quotidien et les opérations courantes.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-git-status",
+        "title": "Git Cheat Sheet: Etat",
+        "action": "show-git"
+      },
+      {
+        "id": "cmd-git-log",
+        "title": "Git Cheat Sheet: Journal",
+        "action": "show-git"
+      },
+      {
+        "id": "cmd-git-terminal",
+        "title": "Git Cheat Sheet: Terminal",
+        "action": "toggle-terminal"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-git-status",
+        "title": "Git Cheat Sheet Menu: Etat",
+        "command": "cmd-git-status"
+      },
+      {
+        "id": "menu-git-terminal",
+        "title": "Git Cheat Sheet Menu: Terminal",
+        "command": "cmd-git-terminal"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-git-cheatsheet",
+        "title": "Git Cheat Sheet",
+        "content": "GIT CHEAT SHEET\n\nInspecter\n  git status\n  git diff\n  git diff --staged\n  git log --oneline --graph --decorate\n\nBranches\n  git branch\n  git switch -c feature/nom\n  git switch main\n  git branch -d feature/nom\n\nModifier\n  git add nom-du-fichier\n  git add -p\n  git commit -m 'message explicite'\n  git restore nom-du-fichier\n  git restore --staged nom-du-fichier\n\nPublier\n  git remote -v\n  git push -u origin feature/nom\n  git pull --rebase\n\nDepannage\n  git stash\n  git stash list\n  git stash pop\n  git bisect start\n\nRegle simple\n  Nommez les branches par intention, verifiez le diff, puis validez."
+      }
+    ]
+  }
+}

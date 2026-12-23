@@ -1,0 +1,35 @@
+{
+  "id": "pack-terminal-guide",
+  "name": "Terminal Guide",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Conseils pour le terminal integre, les fichiers et le cycle de vie.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-terminal-toggle",
+        "title": "Terminal Guide: Terminal",
+        "action": "toggle-terminal"
+      },
+      {
+        "id": "cmd-terminal-tasks",
+        "title": "Terminal Guide: Taches",
+        "action": "show-tasks"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-terminal-toggle",
+        "title": "Terminal Guide Menu: Terminal",
+        "command": "cmd-terminal-toggle"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-terminal-guide",
+        "title": "Terminal Guide",
+        "content": "TERMINAL GUIDE\n\nUsage\n  Le terminal utilise le shell de l utilisateur.\n  Il a les droits du compte qui execute Cami.\n  Le working directory depend du workspace et de la commande.\n\nFlux\n  Les sorties de Gole peuvent aussi apparaitre dans Output.\n  Les commandes de Gole ne sont pas saisies dans le terminal.\n  Utilisez le terminal pour vos propres commandes.\n\nBon usage\n  Verifiez le dossier courant avant une commande destructive.\n  Evitez les secrets en ligne de commande visible.\n  Arretez un processus long avec le moyen fourni par le shell.\n\nLimites\n  Le terminal integre ne remplace pas un shell configure.\n  Les variables d environnement peuvent varier selon le contexte."
+      }
+    ]
+  }
+}

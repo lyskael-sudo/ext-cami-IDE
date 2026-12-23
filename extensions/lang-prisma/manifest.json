@@ -1,0 +1,67 @@
+{
+  "id": "lang-prisma",
+  "name": "Prisma",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Prisma pour .prisma : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "prisma",
+        "extensions": [
+          ".prisma"
+        ],
+        "aliases": [
+          "Prisma",
+          "Prisma Schema"
+        ],
+        "keywords": [
+          "model",
+          "datasource",
+          "generator",
+          "enum",
+          "unique",
+          "id",
+          "relation",
+          "default",
+          "findUnique",
+          "findMany",
+          "create",
+          "update",
+          "delete",
+          "upsert",
+          "include",
+          "select",
+          "where",
+          "orderBy",
+          "limit",
+          "skip",
+          "cursor",
+          "connect",
+          "disconnect",
+          "updateMany",
+          "deleteMany"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

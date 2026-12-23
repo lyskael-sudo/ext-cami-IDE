@@ -1,0 +1,35 @@
+{
+  "id": "pack-http-codes",
+  "name": "HTTP Codes",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Reference des codes de statut HTTP et des en-tetes utiles en clair.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-http-search",
+        "title": "HTTP Codes: Rechercher",
+        "action": "show-search"
+      },
+      {
+        "id": "cmd-http-explorer",
+        "title": "HTTP Codes: Explorateur",
+        "action": "show-explorer"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-http-search",
+        "title": "HTTP Codes Menu: Rechercher",
+        "command": "cmd-http-search"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-http-codes",
+        "title": "HTTP Codes",
+        "content": "HTTP CODES\n\n1xx Informational\n  100 Continue\n  101 Switching Protocols\n\n2xx Success\n  200 OK\n  201 Created\n  202 Accepted\n  204 No Content\n\n3xx Redirection\n  301 Moved Permanently\n  302 Found\n  304 Not Modified\n  307 Temporary Redirect\n\n4xx Client Errors\n  400 Bad Request\n  401 Unauthorized\n  403 Forbidden\n  404 Not Found\n  409 Conflict\n  422 Unprocessable Entity\n  429 Too Many Requests\n\n5xx Server Errors\n  500 Internal Server Error\n  502 Bad Gateway\n  503 Service Unavailable\n  504 Gateway Timeout\n\nUseful headers\n  Content-Type : media type of the body\n  Authorization : credentials for the request\n  Cache-Control : caching directive\n  Location : target of a redirection or created resource"
+      }
+    ]
+  }
+}

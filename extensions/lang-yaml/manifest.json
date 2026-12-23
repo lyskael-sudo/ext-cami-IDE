@@ -1,0 +1,57 @@
+{
+  "id": "lang-yaml",
+  "name": "YAML",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage YAML pour .yaml, .yml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "yaml",
+        "extensions": [
+          ".yaml",
+          ".yml"
+        ],
+        "aliases": [
+          "YAML"
+        ],
+        "keywords": [
+          "true",
+          "false",
+          "null",
+          "yes",
+          "no",
+          "on",
+          "off",
+          "and",
+          "or",
+          "not",
+          "in",
+          "is",
+          "if",
+          "then",
+          "else",
+          "for",
+          "while",
+          "do",
+          "done"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

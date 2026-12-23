@@ -1,0 +1,67 @@
+{
+  "id": "lang-makefile",
+  "name": "Makefile",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Makefile pour .mk, .mak, .make : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "makefile",
+        "extensions": [
+          ".mk",
+          ".mak",
+          ".make"
+        ],
+        "aliases": [
+          "Makefile",
+          "Make"
+        ],
+        "keywords": [
+          "all",
+          "clean",
+          "install",
+          "build",
+          "test",
+          "export",
+          "include",
+          "ifeq",
+          "ifneq",
+          "else",
+          "endif",
+          "define",
+          "endef",
+          "override",
+          "private",
+          "secret",
+          "vpath",
+          "subst",
+          "patsubst",
+          "wildcard",
+          "shell",
+          "dir",
+          "notdir",
+          "suffix",
+          "basename",
+          "addprefix",
+          "addsuffix"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

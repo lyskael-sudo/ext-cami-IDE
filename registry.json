@@ -2,25 +2,634 @@
   "version": 1,
   "extensions": [
     {
-      "id": "cami-themes",
+      "id": "theme-nord",
       "version": "1.0.0",
-      "description": "Four carefully tuned Monaco themes: Nord, Solarized Dark, Monokai, and Tokyo Night.",
-      "manifestPath": "extensions/cami-themes/manifest.json",
-      "sha256": "596f32a20499eea00e14715c4fa2b80ec042c755df6392a4deae46a9d0384a59"
+      "description": "Thème Nord pour l'éditeur Monaco, base vs-dark, avec palette froide et règles de coloration complètes.",
+      "manifestPath": "extensions/theme-nord/manifest.json",
+      "sha256": "0871d3457f0c421e9d10f9acb60fdceaf9527537972d475fdce7fda32e5ded9f"
     },
     {
-      "id": "cami-language-pack",
+      "id": "theme-solarized-dark",
       "version": "1.0.0",
-      "description": "Basic syntax highlighting, comments, and bracket pairs for Zig, Nix, HCL/Terraform, Gleam, and Typst.",
-      "manifestPath": "extensions/cami-language-pack/manifest.json",
-      "sha256": "7e2b26cc035032d2bb7e54f446d1406d2c9d78028cfed0545287900331eb8071"
+      "description": "Thème Solarized Dark pour Monaco, base vs-dark, avec contrastes doux et couleurs canoniques.",
+      "manifestPath": "extensions/theme-solarized-dark/manifest.json",
+      "sha256": "ea2bc24818aed37f2a2e23a88869179165dd5c5b750cdaac7afe47eb506ef484"
     },
     {
-      "id": "cami-workbench",
+      "id": "theme-monokai",
       "version": "1.0.0",
-      "description": "Quick navigation commands and plain-text reference panels for common Cami workflows.",
-      "manifestPath": "extensions/cami-workbench/manifest.json",
-      "sha256": "d5927295d590514e6fc5e08af9e1112c965dd9b5a3a8e0af933318f5f7fc4824"
+      "description": "Thème Monokai pour Monaco, base vs-dark, avec vert foncé chaud et accents magenta et jaune.",
+      "manifestPath": "extensions/theme-monokai/manifest.json",
+      "sha256": "bbd52810b720886e2a1bf6f2c2fc3f38ca6999c96b333d8eea47ee9d4cadfc16"
+    },
+    {
+      "id": "theme-tokyo-night",
+      "version": "1.0.0",
+      "description": "Thème Tokyo Night pour Monaco, base vs-dark, avec bleus profonds et accents vifs.",
+      "manifestPath": "extensions/theme-tokyo-night/manifest.json",
+      "sha256": "9c5701440c629570b6fac691f0da2387a0ba741206614988301f0759a56a5e7c"
+    },
+    {
+      "id": "theme-catppuccin-mocha",
+      "version": "1.0.0",
+      "description": "Thème Catppuccin Mocha pour Monaco, base vs-dark, avec douceur rose et bleus étendus.",
+      "manifestPath": "extensions/theme-catppuccin-mocha/manifest.json",
+      "sha256": "31cb7dfea7ff50d43e1add79ad1afc3ddcba46839d7f64ff3085505a2d69d486"
+    },
+    {
+      "id": "theme-gruvbox-dark",
+      "version": "1.0.0",
+      "description": "Thème Gruvbox Dark pour Monaco, base vs-dark, avec vert olive et orange chaud.",
+      "manifestPath": "extensions/theme-gruvbox-dark/manifest.json",
+      "sha256": "d86a76df9df82d43b67f71add6aa2c80860392811c23f52c8e8e23fbbc380ff0"
+    },
+    {
+      "id": "theme-gruvbox-light",
+      "version": "1.0.0",
+      "description": "Thème Gruvbox Light pour Monaco, base vs, avec papier chaud et accents contrastés.",
+      "manifestPath": "extensions/theme-gruvbox-light/manifest.json",
+      "sha256": "02cf72f1e1b0f99f60d07c525d15df4bae15f06268dd1c2b245feea6a66d0124"
+    },
+    {
+      "id": "theme-one-dark",
+      "version": "1.0.0",
+      "description": "Thème One Dark pour Monaco, base vs-dark, avec bleu-gris et couleurs atomiques.",
+      "manifestPath": "extensions/theme-one-dark/manifest.json",
+      "sha256": "8adc6bafefde4136c0535f8dba759e8d659ea6696b0de1e65be5b83f8c389dd6"
+    },
+    {
+      "id": "theme-one-light",
+      "version": "1.0.0",
+      "description": "Thème One Light pour Monaco, base vs, avec fond neutre et accents bleu et vert.",
+      "manifestPath": "extensions/theme-one-light/manifest.json",
+      "sha256": "03c172c2b253132154f58293f8277fe63a38980a7e40cdcec00cf68663dbaae8"
+    },
+    {
+      "id": "theme-rose-pine",
+      "version": "1.0.0",
+      "description": "Thème Rosé Pine pour Monaco, base vs-dark, avec prune, saumon et bleu glacial.",
+      "manifestPath": "extensions/theme-rose-pine/manifest.json",
+      "sha256": "a004cfb80370693321afb2dd3bf374555e9bde46e35fa6be5e842e152bf4286d"
+    },
+    {
+      "id": "theme-cyberpunk-cyan",
+      "version": "1.0.0",
+      "description": "Thème Cyberpunk Cyan pour Monaco, base vs-dark, avec cyan, magenta et fond violet noir.",
+      "manifestPath": "extensions/theme-cyberpunk-cyan/manifest.json",
+      "sha256": "72888e2a5d6ab6a538b570c6ea48d35ff499cb181064e28eb4ed457ec100cd80"
+    },
+    {
+      "id": "theme-obsidian",
+      "version": "1.0.0",
+      "description": "Thème Obsidian pour Monaco, base vs-dark, avec gris chaud et bleu de code classique.",
+      "manifestPath": "extensions/theme-obsidian/manifest.json",
+      "sha256": "3296003e344adda7f2104d05a8e92bff42e948273ba53bde7d08f332e55ca1d8"
+    },
+    {
+      "id": "theme-high-contrast",
+      "version": "1.0.0",
+      "description": "Thème à fort contraste pour Monaco, base vs-dark, avec fond noir et couleurs saturées.",
+      "manifestPath": "extensions/theme-high-contrast/manifest.json",
+      "sha256": "54c52bf2c5f3d4f7625bafdd58d59bd2c11c35eed420319441dfe0e14807c793"
+    },
+    {
+      "id": "theme-dracula",
+      "version": "1.0.0",
+      "description": "Thème Dracula pour Monaco, base vs-dark, avec violet, rose et vert électrique.",
+      "manifestPath": "extensions/theme-dracula/manifest.json",
+      "sha256": "a33562d434405aba5f4491aee0d8bcb5ae6399730192fd198dd414470a4ca94d"
+    },
+    {
+      "id": "theme-night-owl",
+      "version": "1.0.0",
+      "description": "Thème Night Owl pour Monaco, base vs-dark, avec bleu nuit et verts doux.",
+      "manifestPath": "extensions/theme-night-owl/manifest.json",
+      "sha256": "45c3cac17f765236dbc21ae32d35e3e703490f7ebbecea55bc11496678ecd2cd"
+    },
+    {
+      "id": "theme-palenight",
+      "version": "1.0.0",
+      "description": "Thème Palenight pour Monaco, base vs-dark, avec indigo et lavande.",
+      "manifestPath": "extensions/theme-palenight/manifest.json",
+      "sha256": "3353a4c602dc8e054309ad4ae3da8cdd9265ae3f4f462df737df1cf7969dbcd0"
+    },
+    {
+      "id": "theme-material-darker",
+      "version": "1.0.0",
+      "description": "Thème Material Darker pour Monaco, base vs-dark, avec gris chaud et accents cyan.",
+      "manifestPath": "extensions/theme-material-darker/manifest.json",
+      "sha256": "a9f7207173c44ce5d84c531e0d78d815b44e0cf9dae0f5d8a0e94c24ce4fe4a2"
+    },
+    {
+      "id": "theme-material-ocean",
+      "version": "1.0.0",
+      "description": "Thème Material Ocean pour Monaco, base vs-dark, avec bleu marine et accents cyan.",
+      "manifestPath": "extensions/theme-material-ocean/manifest.json",
+      "sha256": "5e3c34eb99acc9c276e6d58a34e0c1ca00cbf7f1c96e578bfeebee7a6177ce80"
+    },
+    {
+      "id": "theme-synthwave",
+      "version": "1.0.0",
+      "description": "Thème Synthwave pour Monaco, base vs-dark, avec magenta, jaune et bleu électrique.",
+      "manifestPath": "extensions/theme-synthwave/manifest.json",
+      "sha256": "fc6e749b03adbe9430cdb6e04812d472ffbdcf4d0168dba2900bc85afbded572"
+    },
+    {
+      "id": "theme-amber",
+      "version": "1.0.0",
+      "description": "Thème Ambre pour Monaco, base vs-dark, avec orange chaud et fond brun sombre.",
+      "manifestPath": "extensions/theme-amber/manifest.json",
+      "sha256": "6db389679a18c82a4c985efeb2c1aac7469cac2a07203faa7bea5faeb3f3108d"
+    },
+    {
+      "id": "theme-forest",
+      "version": "1.0.0",
+      "description": "Thème Forest pour Monaco, base vs-dark, avec verts profonds et accents cyan.",
+      "manifestPath": "extensions/theme-forest/manifest.json",
+      "sha256": "2614a8a8931968b2e8f9246bea7ddbc413723f09fac59548646f81f0f6f30c4d"
+    },
+    {
+      "id": "theme-lavender",
+      "version": "1.0.0",
+      "description": "Thème Lavender pour Monaco, base vs-dark, avec violet pâle et bleu clair.",
+      "manifestPath": "extensions/theme-lavender/manifest.json",
+      "sha256": "a0c5653505fc319bede859e6ebb2c341ab2b4e7afb706d736977eb756083752d"
+    },
+    {
+      "id": "theme-peach-blossom",
+      "version": "1.0.0",
+      "description": "Thème Peach Blossom pour Monaco, base vs-dark, avec saumon rose et bleu doux.",
+      "manifestPath": "extensions/theme-peach-blossom/manifest.json",
+      "sha256": "92a87d3386f479b735195c948af7587ea942638140cf3decf5b25215ed57df68"
+    },
+    {
+      "id": "theme-solarized-light",
+      "version": "1.0.0",
+      "description": "Thème Solarized Light pour Monaco, base vs, avec crème clair et contrastes maîtrisés.",
+      "manifestPath": "extensions/theme-solarized-light/manifest.json",
+      "sha256": "2be45bb99c460f4249517012582a3c1cb5e8c81c52d6215bdf9e0aca7dc838ed"
+    },
+    {
+      "id": "theme-everforest",
+      "version": "1.0.0",
+      "description": "Thème Everforest pour Monaco, base vs-dark, avec vert forêt et tonalité naturelle.",
+      "manifestPath": "extensions/theme-everforest/manifest.json",
+      "sha256": "2da15bd0f92fed4029082d1c01133ffaf3a8caea82eec1dd332fd100f362c122"
+    },
+    {
+      "id": "lang-python",
+      "version": "1.0.0",
+      "description": "Configuration de langage Python pour .py, .pyi, .pyw : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-python/manifest.json",
+      "sha256": "a80f199f874a4c4565e5a64a86664f4099a3c9a57fe4291bf9c7b43fb22d8511"
+    },
+    {
+      "id": "lang-bash",
+      "version": "1.0.0",
+      "description": "Configuration de langage Bash / Shell pour .sh, .bash : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-bash/manifest.json",
+      "sha256": "a44e5df1c21de89b625f81c3a13699c5f5ddea92bd7c1311ea84403a6d609adf"
+    },
+    {
+      "id": "lang-c",
+      "version": "1.0.0",
+      "description": "Configuration de langage C pour .c, .h : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-c/manifest.json",
+      "sha256": "5bbfaa0510019c65a4e6ab8660ceb8e01dc871097f2f2d379c02082af0cd0948"
+    },
+    {
+      "id": "lang-cpp",
+      "version": "1.0.0",
+      "description": "Configuration de langage C++ pour .cpp, .cc, .cxx, .hpp, .hh, .hxx : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-cpp/manifest.json",
+      "sha256": "c8329bb311bd56b3683c41cd92c42292f9f536528ba877998174ce085f2651aa"
+    },
+    {
+      "id": "lang-rust",
+      "version": "1.0.0",
+      "description": "Configuration de langage Rust pour .rs : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-rust/manifest.json",
+      "sha256": "1c50f44ab71780d6440ac1248e4d59649b146315c9b774e87c9f6506b93e803b"
+    },
+    {
+      "id": "lang-go",
+      "version": "1.0.0",
+      "description": "Configuration de langage Go pour .go : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-go/manifest.json",
+      "sha256": "f5097e5e27a0682c6a733c0888694afe195be73ab5433b0e3b26495d2ff972a0"
+    },
+    {
+      "id": "lang-typescript",
+      "version": "1.0.0",
+      "description": "Configuration de langage TypeScript pour .ts, .tsx, .mts, .cts : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-typescript/manifest.json",
+      "sha256": "3efc5978d63f828b331dbe6311f91e7dbc11f7ac246bcd4e691d3e71169b89a9"
+    },
+    {
+      "id": "lang-javascript",
+      "version": "1.0.0",
+      "description": "Configuration de langage JavaScript pour .js, .jsx, .mjs, .cjs : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-javascript/manifest.json",
+      "sha256": "27ef0ce9a0d3d711190ed7a640de000ccb5b480fcc3adce9b0b1c2539f13dc67"
+    },
+    {
+      "id": "lang-sql",
+      "version": "1.0.0",
+      "description": "Configuration de langage SQL pour .sql : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-sql/manifest.json",
+      "sha256": "bb7c106170e74517f86e5cc49a688d194ac4f6d6cb1b4cec19f54e4773899902"
+    },
+    {
+      "id": "lang-dockerfile",
+      "version": "1.0.0",
+      "description": "Configuration de langage Dockerfile pour .dockerfile : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-dockerfile/manifest.json",
+      "sha256": "379b7d3be0b509045f2029a21d822c574d7bc18747f8a5772ae471e0238c9a7b"
+    },
+    {
+      "id": "lang-toml",
+      "version": "1.0.0",
+      "description": "Configuration de langage TOML pour .toml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-toml/manifest.json",
+      "sha256": "35184995ab0184513cedb1f759d44f89806db351f78db9b45e57274920ed0b53"
+    },
+    {
+      "id": "lang-yaml",
+      "version": "1.0.0",
+      "description": "Configuration de langage YAML pour .yaml, .yml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-yaml/manifest.json",
+      "sha256": "b04fba0906584e68326f1f13eee8a76ac73505aba1ea93fcfc31b19078546cea"
+    },
+    {
+      "id": "lang-ini",
+      "version": "1.0.0",
+      "description": "Configuration de langage INI pour .ini, .cfg : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-ini/manifest.json",
+      "sha256": "97c5cac46f66f1c46137a91bf67139007f54be7cd7ab1f2e3ceafa98d623f85d"
+    },
+    {
+      "id": "lang-makefile",
+      "version": "1.0.0",
+      "description": "Configuration de langage Makefile pour .mk, .mak, .make : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-makefile/manifest.json",
+      "sha256": "fdce47d0447b28f3d991526bc172efe026cde7a776fd2656ef788fe23f59ccb8"
+    },
+    {
+      "id": "lang-cmake",
+      "version": "1.0.0",
+      "description": "Configuration de langage CMake pour .cmake, .cmake.in : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-cmake/manifest.json",
+      "sha256": "d9c71508344b5c48cb2caf6b7db94581ff7b7cf4965aed313808afedc28e04c4"
+    },
+    {
+      "id": "lang-nix",
+      "version": "1.0.0",
+      "description": "Configuration de langage Nix pour .nix : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-nix/manifest.json",
+      "sha256": "05a376b3a9fc50cb4a712b8a58917bcab8b44c16a0243ecd6a5360da920c62a9"
+    },
+    {
+      "id": "lang-lua",
+      "version": "1.0.0",
+      "description": "Configuration de langage Lua pour .lua : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-lua/manifest.json",
+      "sha256": "b2730d51bafc9ee071cab04e0ba5945775cda8944da11863a79d7b493461843e"
+    },
+    {
+      "id": "lang-zig",
+      "version": "1.0.0",
+      "description": "Configuration de langage Zig pour .zig : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-zig/manifest.json",
+      "sha256": "6c24a8b7d3a0fa8fe52b3fae1f85d3c2677e28f76028190b78bebc01b8121dbd"
+    },
+    {
+      "id": "lang-kotlin",
+      "version": "1.0.0",
+      "description": "Configuration de langage Kotlin pour .kt, .kts : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-kotlin/manifest.json",
+      "sha256": "a9205875820d6f5b53a2bc6acd0db284fcede4b0e5a84da67ba67dbeefbb76e4"
+    },
+    {
+      "id": "lang-swift",
+      "version": "1.0.0",
+      "description": "Configuration de langage Swift pour .swift : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-swift/manifest.json",
+      "sha256": "755277e6e8e42ad96e24ff299c9dc09fb70a32c7f3ab180cef926c651e705cd7"
+    },
+    {
+      "id": "lang-dart",
+      "version": "1.0.0",
+      "description": "Configuration de langage Dart pour .dart : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-dart/manifest.json",
+      "sha256": "b7dfef4a40a16dc19c076a1e11654ef55de1cfa6308b4a46fb91c0425cfb43d4"
+    },
+    {
+      "id": "lang-elixir",
+      "version": "1.0.0",
+      "description": "Configuration de langage Elixir pour .ex, .exs, .eex : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-elixir/manifest.json",
+      "sha256": "fdce8bf38132d471ad414e9b14ecd3c042427717cd0f17bc563da7c3110e0bd6"
+    },
+    {
+      "id": "lang-haskell",
+      "version": "1.0.0",
+      "description": "Configuration de langage Haskell pour .hs, .lhs : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-haskell/manifest.json",
+      "sha256": "4c3dcda3d66b812b0bab523bd1bbd3ee26fca7f1533789477ff53565b46a4cb2"
+    },
+    {
+      "id": "lang-ruby",
+      "version": "1.0.0",
+      "description": "Configuration de langage Ruby pour .rb, .rake, .gemspec : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-ruby/manifest.json",
+      "sha256": "a9edc40508e78bc0de3396b9c5f62f817ec38b9f4d0e25f6dafc8f5a27095b47"
+    },
+    {
+      "id": "lang-php",
+      "version": "1.0.0",
+      "description": "Configuration de langage PHP pour .php, .phtml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-php/manifest.json",
+      "sha256": "272cb6026936e9335b543fb5fdad2caaf7544feccf95f4b430d9296abbf4655d"
+    },
+    {
+      "id": "lang-graphql",
+      "version": "1.0.0",
+      "description": "Configuration de langage GraphQL pour .graphql, .gql : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-graphql/manifest.json",
+      "sha256": "d556b7ec979cbe5637e5102a5d7d880dceacc39e4df8d20c3a88259fe7d5db0b"
+    },
+    {
+      "id": "lang-prisma",
+      "version": "1.0.0",
+      "description": "Configuration de langage Prisma pour .prisma : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-prisma/manifest.json",
+      "sha256": "721bd5642ea606296275fafa735b1a6ae4b79fd66707a718bbdd56c5a7be0545"
+    },
+    {
+      "id": "lang-hcl",
+      "version": "1.0.0",
+      "description": "Configuration de langage HCL / Terraform pour .tf, .tfvars, .hcl : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-hcl/manifest.json",
+      "sha256": "05165984013683d3273613b14702210635194bec595051fa48ac0e3917a8643f"
+    },
+    {
+      "id": "lang-nginx",
+      "version": "1.0.0",
+      "description": "Configuration de langage Nginx pour .nginx, .conf : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-nginx/manifest.json",
+      "sha256": "158b85ba41aa93668b8e701cb0b0fa4d514eb724d075b16865004f3f9ba0df45"
+    },
+    {
+      "id": "lang-html",
+      "version": "1.0.0",
+      "description": "Configuration de langage HTML pour .html, .htm, .xhtml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-html/manifest.json",
+      "sha256": "ecbfb5fe3acaae1a1a46204cb3201e9e97f2d2cce34a639d513b1f8e250f4c69"
+    },
+    {
+      "id": "lang-css",
+      "version": "1.0.0",
+      "description": "Configuration de langage CSS pour .css, .pcss, .postcss : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-css/manifest.json",
+      "sha256": "9ffa1e9987ff81cd091afcae4b5818c16d2303b2795a6dda723cd9efe1235881"
+    },
+    {
+      "id": "lang-markdown",
+      "version": "1.0.0",
+      "description": "Configuration de langage Markdown pour .md, .markdown, .mdx : mots-clés et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-markdown/manifest.json",
+      "sha256": "95063c305055ba91bad38fce1a8e1e42d29d83d7254c9ca55c329285c04c6357"
+    },
+    {
+      "id": "lang-json",
+      "version": "1.0.0",
+      "description": "Configuration de langage JSON pour .json, .jsonc, .jsonl : mots-clés et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-json/manifest.json",
+      "sha256": "c9fe35f8cad169f0174088e8535f88b991c156282be264a94a7c98aeea457527"
+    },
+    {
+      "id": "lang-gleam",
+      "version": "1.0.0",
+      "description": "Configuration de langage Gleam pour .gleam : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-gleam/manifest.json",
+      "sha256": "91de17662bb5642d8eae7742a729f893c4259be0eebc2d9c1a3b3e1d0d6a3396"
+    },
+    {
+      "id": "lang-typst",
+      "version": "1.0.0",
+      "description": "Configuration de langage Typst pour .typ : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+      "manifestPath": "extensions/lang-typst/manifest.json",
+      "sha256": "eaaaa3ebaa615d55ca5ed3069d266828648413202c8e08d980f1124a697bdd00"
+    },
+    {
+      "id": "pack-workbench",
+      "version": "1.0.0",
+      "description": "Navigation rapide entre les vues de Cami et panneaux de référence pour le quotidien.",
+      "manifestPath": "extensions/pack-workbench/manifest.json",
+      "sha256": "e9061bd7f93f39973536a9eea9189055622c90a1acd860a8c0c5b3b7dd30d502"
+    },
+    {
+      "id": "pack-git-cheat-sheet",
+      "version": "1.0.0",
+      "description": "Reference texte de commandes Git pour le quotidien et les opérations courantes.",
+      "manifestPath": "extensions/pack-git-cheat-sheet/manifest.json",
+      "sha256": "4ef79711775b47b02f0b9c3f5bdff978da7b871799a1c7e44665944e16c933f6"
+    },
+    {
+      "id": "pack-regex-helper",
+      "version": "1.0.0",
+      "description": "Aide texte aux expressions regulieres avec exemples et pièges courants.",
+      "manifestPath": "extensions/pack-regex-helper/manifest.json",
+      "sha256": "699871ac2b59bb82dbe71d47943932962aa60f49dcf3f345f5b47233750b85b0"
+    },
+    {
+      "id": "pack-http-codes",
+      "version": "1.0.0",
+      "description": "Reference des codes de statut HTTP et des en-tetes utiles en clair.",
+      "manifestPath": "extensions/pack-http-codes/manifest.json",
+      "sha256": "5e5d875ff7b18eea75cffa560bceb3097ba07cd388841f3cfe38c8ace3787d33"
+    },
+    {
+      "id": "pack-linux-cli",
+      "version": "1.0.0",
+      "description": "Commandes essentielles de l interface ligne de commande Linux en reference.",
+      "manifestPath": "extensions/pack-linux-cli/manifest.json",
+      "sha256": "307f71797f8631db67bfba2d5097e5618592d1aed909cca0ca58bdbde942198b"
+    },
+    {
+      "id": "pack-python-tips",
+      "version": "1.0.0",
+      "description": "Conseils pratiques pour écrire et debugger du Python dans Cami.",
+      "manifestPath": "extensions/pack-python-tips/manifest.json",
+      "sha256": "9224b00bd49979380a8fe81365217872bc2652ab304eccb8de19440b564c7dca"
+    },
+    {
+      "id": "pack-cpp-pointers",
+      "version": "1.0.0",
+      "description": "Reference sur les pointeurs, references et cycles de vie en C++.",
+      "manifestPath": "extensions/pack-cpp-pointers/manifest.json",
+      "sha256": "28c7ddcdeb63e985610f3b8ac299afaac0880920954c20df1158c2753c1b921f"
+    },
+    {
+      "id": "pack-docker-commands",
+      "version": "1.0.0",
+      "description": "Commandes Docker courantes pour images, conteneurs et volume.",
+      "manifestPath": "extensions/pack-docker-commands/manifest.json",
+      "sha256": "4d8cb6c3e2429ce5503c841ee5ccddce563cd4bdc2ba0a0f348f6e7534fd06a2"
+    },
+    {
+      "id": "pack-sql-quick-ref",
+      "version": "1.0.0",
+      "description": "Reference rapide des commandes SQL pour interroger et modifier des donnees.",
+      "manifestPath": "extensions/pack-sql-quick-ref/manifest.json",
+      "sha256": "a2c9d5d4e967f35c2ab95ddca8ba268219a2665768f98e03e7652ecf014b96ac"
+    },
+    {
+      "id": "pack-json-yaml-tips",
+      "version": "1.0.0",
+      "description": "Conseils de structure pour JSON et YAML et erreurs de formatting courantes.",
+      "manifestPath": "extensions/pack-json-yaml-tips/manifest.json",
+      "sha256": "b5926a035a6e74ab5a3000fd030848dccd76441ece27eff21b23f5847f333f5b"
+    },
+    {
+      "id": "pack-workspace-trust",
+      "version": "1.0.0",
+      "description": "Comprendre la confiance du workspace et les limites du mode restreint.",
+      "manifestPath": "extensions/pack-workspace-trust/manifest.json",
+      "sha256": "2fe12f22c9d4749e6d6e574000218ba7655b49c3a2c6c05f579a92824fd156dc"
+    },
+    {
+      "id": "pack-markdown-guide",
+      "version": "1.0.0",
+      "description": "Guide texte de redaction Markdown pour la documentation et les notes.",
+      "manifestPath": "extensions/pack-markdown-guide/manifest.json",
+      "sha256": "068a1de1aa06ebe20af50c953537b68f3849cbb2d4cd5c603962578fa1cc8773"
+    },
+    {
+      "id": "pack-keyboard-shortcuts",
+      "version": "1.0.0",
+      "description": "Reference des raccourcis Cami sous Windows, Linux et macOS.",
+      "manifestPath": "extensions/pack-keyboard-shortcuts/manifest.json",
+      "sha256": "e11642b4e9f2951bb0549dc38b6a1ccf0d13b8d838ceeb4430b8fbd2bd397006"
+    },
+    {
+      "id": "pack-debugging-guide",
+      "version": "1.0.0",
+      "description": "Methode de debogage avec points d arrebit, pas a pas et sortie Cami.",
+      "manifestPath": "extensions/pack-debugging-guide/manifest.json",
+      "sha256": "970704ab0bcaf2f3b79293ad57de708135e2573dc2bb29287180f428a2addcce"
+    },
+    {
+      "id": "pack-tasks-guide",
+      "version": "1.0.0",
+      "description": "Utiliser les taches Cami issue de package.json, .cami ou .vscode.",
+      "manifestPath": "extensions/pack-tasks-guide/manifest.json",
+      "sha256": "2c693c217a9354b8cc103e670d43e7370de61b8deb32691175f181933ec3ee88"
+    },
+    {
+      "id": "pack-terminal-guide",
+      "version": "1.0.0",
+      "description": "Conseils pour le terminal integre, les fichiers et le cycle de vie.",
+      "manifestPath": "extensions/pack-terminal-guide/manifest.json",
+      "sha256": "91be4195154947a596d9118a487e65326dd083a91fbdc6d1b6041d68ce72536d"
+    },
+    {
+      "id": "pack-search-guide",
+      "version": "1.0.0",
+      "description": "Utiliser la recherche de fichiers et la recherche textuelle du workspace.",
+      "manifestPath": "extensions/pack-search-guide/manifest.json",
+      "sha256": "a5c04631661cb31d6d4839f614df9751294d13481b739a1145714f2a63907e25"
+    },
+    {
+      "id": "pack-git-branching",
+      "version": "1.0.0",
+      "description": "Flux de travail sur les branches, les merges et les integrations.",
+      "manifestPath": "extensions/pack-git-branching/manifest.json",
+      "sha256": "b45570b9e6e8bfa34821881457f9fc53fac0b7e28086999a763f557c3064b8fa"
+    },
+    {
+      "id": "pack-code-review-checklist",
+      "version": "1.0.0",
+      "description": "Checklist texte pour relire un diff avant validation ou integration.",
+      "manifestPath": "extensions/pack-code-review-checklist/manifest.json",
+      "sha256": "402b88e9ebc02d8294c3287a675b62616507c463bacd47b97cec0f48ec0be8e2"
+    },
+    {
+      "id": "pack-api-cheatsheet",
+      "version": "1.0.0",
+      "description": "Reference des methodes HTTP, en-tetes et patterns d appel courants.",
+      "manifestPath": "extensions/pack-api-cheatsheet/manifest.json",
+      "sha256": "02d77bf28c4db00612cca42bf0c52dc0d44ba1bfacf1b70527d368a73ecfb802"
+    },
+    {
+      "id": "gole-quick-start",
+      "version": "1.0.0",
+      "description": "Premiers pas avec Gole : workspace, fournisseur et premiere demande.",
+      "manifestPath": "extensions/gole-quick-start/manifest.json",
+      "sha256": "33f49bc00fa00e68a8134b6ad7e3757e3b78fececc4db4ce588e1bf2dcd4784d"
+    },
+    {
+      "id": "gole-approvals",
+      "version": "1.0.0",
+      "description": "Comprendre les demandes d approbation et le mode de confiance de Gole.",
+      "manifestPath": "extensions/gole-approvals/manifest.json",
+      "sha256": "f9222322bb3bb29096957c4184fe7a0dbdcdb58afc708cacb81b8f0bf0bf244d"
+    },
+    {
+      "id": "gole-sessions",
+      "version": "1.0.0",
+      "description": "Gérer les sessions Gole, le contexte et la reprise apres interruption.",
+      "manifestPath": "extensions/gole-sessions/manifest.json",
+      "sha256": "239beca5b9d11e82aedd025b69ea3992f822acbb20b14ce60eeb071f4a696017"
+    },
+    {
+      "id": "gole-tools-and-mcp",
+      "version": "1.0.0",
+      "description": "Outils, sous-agents et serveurs MCP utilisables par Gole.",
+      "manifestPath": "extensions/gole-tools-and-mcp/manifest.json",
+      "sha256": "11b44c57f6159de21bdafedaad8dbc4415908f4a5f771dc244971a2427370bed"
+    },
+    {
+      "id": "gole-prompts",
+      "version": "1.0.0",
+      "description": "Modèles de consigne pour des demandes Gole claires et sûres.",
+      "manifestPath": "extensions/gole-prompts/manifest.json",
+      "sha256": "4de801a67e302339b2e4ef5ffa483f9c86e8a79179f419c104000fa8fb848a3a"
+    },
+    {
+      "id": "workflow-terminal",
+      "version": "1.0.0",
+      "description": "Circuits de terminal pour devoir, tester et depanner un workspace.",
+      "manifestPath": "extensions/workflow-terminal/manifest.json",
+      "sha256": "c67ab25be9b6afb6080ea9e57313ccfdd3e15db49ff88d8d4f80a778838ced79"
+    },
+    {
+      "id": "workflow-debugging",
+      "version": "1.0.0",
+      "description": "Circulaire de debogage depuis le diagnostic jusqu a la regression.",
+      "manifestPath": "extensions/workflow-debugging/manifest.json",
+      "sha256": "d594f4116ae410df2603b162e37f27a25587de7daec14b128baa00ad2b2deaec"
+    },
+    {
+      "id": "workflow-tasks",
+      "version": "1.0.0",
+      "description": "Circulaire de taches depuis la configuration jusqu a la execution.",
+      "manifestPath": "extensions/workflow-tasks/manifest.json",
+      "sha256": "b7d95681c634de7afb807e9d1358f30fba4acc80cb115030b21de48308a2ea09"
+    },
+    {
+      "id": "workflow-search",
+      "version": "1.0.0",
+      "description": "Circulaire de recherche de fichiers et de contenu dans le workspace.",
+      "manifestPath": "extensions/workflow-search/manifest.json",
+      "sha256": "2b930b9ae1b72de515cdd2c8687b41ba15e5890592aad663a37ffeff51832e1b"
+    },
+    {
+      "id": "workflow-settings-and-trust",
+      "version": "1.0.0",
+      "description": "Regler Cami et comprendre la confiance et les donnees utilisateur.",
+      "manifestPath": "extensions/workflow-settings-and-trust/manifest.json",
+      "sha256": "495e3d9838bf84f6d4d268ab8cbc151366121d3025c430e9da41595c4a8aab62"
     }
   ]
 }

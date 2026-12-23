@@ -1,0 +1,35 @@
+{
+  "id": "gole-approvals",
+  "name": "Gole Approvals",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Comprendre les demandes d approbation et le mode de confiance de Gole.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-gole-approval",
+        "title": "Gole Approvals: Gole",
+        "action": "show-gole"
+      },
+      {
+        "id": "cmd-gole-trust",
+        "title": "Gole Approvals: Reglages",
+        "action": "open-settings"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-gole-approval",
+        "title": "Gole Approvals Menu: Gole",
+        "command": "cmd-gole-approval"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-gole-approvals",
+        "title": "Gole Approvals",
+        "content": "GOLE APPROVALS\n\nCe qui demande approbation\n  Modification de fichier.\n  Commande shell.\n  Lancement de sous-agent.\n  Appel MCP.\n\nDecision\n  Approuvez une action ciblee et comprehensible.\n  Refusez une action large ou ambiguë.\n  Arretez la tache si le comportement derive.\n\nWorkspace\n  Un workspace non approuve restreint Gole et les outils.\n  La confiance est memorisee par chemin.\n\nApres refus\n  L action n est pas executee.\n  La tache peut etre ajustee ou arretee.\n  Le journal reste visible pour comprendre."
+      }
+    ]
+  }
+}

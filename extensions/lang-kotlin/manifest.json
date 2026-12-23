@@ -1,0 +1,80 @@
+{
+  "id": "lang-kotlin",
+  "name": "Kotlin",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Kotlin pour .kt, .kts : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "kotlin",
+        "extensions": [
+          ".kt",
+          ".kts"
+        ],
+        "aliases": [
+          "Kotlin",
+          "KTS"
+        ],
+        "keywords": [
+          "fun",
+          "val",
+          "var",
+          "if",
+          "else",
+          "when",
+          "for",
+          "while",
+          "do",
+          "return",
+          "class",
+          "interface",
+          "object",
+          "data",
+          "sealed",
+          "enum",
+          "in",
+          "is",
+          "as",
+          "null",
+          "true",
+          "false",
+          "package",
+          "import",
+          "override",
+          "private",
+          "public",
+          "protected",
+          "internal",
+          "suspend",
+          "inline",
+          "noinline",
+          "tailrec",
+          "companion",
+          "constructor",
+          "init",
+          "typealias"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

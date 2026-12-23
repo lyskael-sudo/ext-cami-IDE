@@ -1,0 +1,35 @@
+{
+  "id": "pack-markdown-guide",
+  "name": "Markdown Guide",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Guide texte de redaction Markdown pour la documentation et les notes.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-markdown-explorer",
+        "title": "Markdown Guide: Explorateur",
+        "action": "show-explorer"
+      },
+      {
+        "id": "cmd-markdown-search",
+        "title": "Markdown Guide: Rechercher",
+        "action": "show-search"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-markdown-explorer",
+        "title": "Markdown Guide Menu: Explorateur",
+        "command": "cmd-markdown-explorer"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-markdown-guide",
+        "title": "Markdown Guide",
+        "content": "MARKDOWN GUIDE\n\nStructure\n  Un titre par niveau, sans saut inutile.\n  Des paragraphes courts et des listes planes.\n  Des liens avec un libelle explicite.\n\nMise en forme\n  Gras pour l insistence, pas pour remplacer un titre.\n  Code inline pour un identifiant, bloc pour un exemple.\n  Tableaux simples pour comparer des options.\n\nDocumentation\n  Decrivez le but, les prerequis et l usage.\n  Includez un exemple de commande complet.\n  Mentionnez les limites et le comportement attendu.\n\nImages et liens\n  Utilisez des chemins relatifs dans le depot.\n  Verifiez que les cibles existent.\n  Evitez les liens automatique dans le texte.\n\nRelecture\n  Verifiez l arborescence des titres.\n  Corrigez les fautes et les references.\n  Testez l apercu avant de valider."
+      }
+    ]
+  }
+}

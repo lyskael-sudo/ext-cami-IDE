@@ -1,0 +1,77 @@
+{
+  "id": "lang-sql",
+  "name": "SQL",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage SQL pour .sql : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "sql",
+        "extensions": [
+          ".sql"
+        ],
+        "aliases": [
+          "SQL",
+          "Structured Query Language"
+        ],
+        "keywords": [
+          "select",
+          "from",
+          "where",
+          "insert",
+          "into",
+          "values",
+          "update",
+          "set",
+          "delete",
+          "create",
+          "table",
+          "alter",
+          "drop",
+          "join",
+          "left",
+          "right",
+          "inner",
+          "outer",
+          "on",
+          "group",
+          "by",
+          "order",
+          "limit",
+          "offset",
+          "and",
+          "or",
+          "not",
+          "null",
+          "true",
+          "false",
+          "as",
+          "distinct",
+          "begin",
+          "commit",
+          "rollback"
+        ],
+        "lineComment": "--",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

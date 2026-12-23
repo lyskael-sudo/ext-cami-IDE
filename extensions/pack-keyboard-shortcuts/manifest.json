@@ -1,0 +1,35 @@
+{
+  "id": "pack-keyboard-shortcuts",
+  "name": "Keyboard Shortcuts",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Reference des raccourcis Cami sous Windows, Linux et macOS.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-shortcuts-settings",
+        "title": "Keyboard Shortcuts: Reglages",
+        "action": "open-settings"
+      },
+      {
+        "id": "cmd-shortcuts-terminal",
+        "title": "Keyboard Shortcuts: Terminal",
+        "action": "toggle-terminal"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-shortcuts-settings",
+        "title": "Keyboard Shortcuts Menu: Reglages",
+        "command": "cmd-shortcuts-settings"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-keyboard-shortcuts",
+        "title": "Keyboard Shortcuts",
+        "content": "KEYBOARD SHORTCUTS\n\nFichiers\n  Ctrl+P ou Cmd+P : ouvrir rapidement un fichier.\n  Ctrl+Shift+P ou Cmd+Shift+P : palette de commandes.\n  Ctrl+O ou Cmd+O : ouvrir un dossier.\n  Ctrl+N ou Cmd+N : nouveau fichier.\n  Ctrl+Shift+N ou Cmd+Shift+N : nouveau dossier.\n\nEdition\n  Ctrl+S ou Cmd+S : enregistrer.\n  Ctrl+Alt+S ou Cmd+Alt+S : enregistrer tout.\n  Ctrl+W ou Cmd+W : fermer l onglet actif.\n\nNavigation\n  Ctrl+B ou Cmd+B : afficher ou masquer la barre laterale.\n  Ctrl+J ou Cmd+J : afficher ou masquer le panneau inferieur.\n  Ctrl+Shift+accent grave ou Cmd+Shift+accent grave : afficher ou masquer le terminal.\n\nDepannage\n  F5 : demarrer ou continuer le debogage.\n  Shift+F5 : arreter le debogage.\n  F9 : ajouter ou retirer un point d arrebit.\n  F10, F11 et Shift+F11 : pas a pas, entrer, sortir.\n\nRemarque\n  Certains raccourcis dependent du focus ou du systeme."
+      }
+    ]
+  }
+}

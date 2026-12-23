@@ -1,0 +1,74 @@
+{
+  "id": "lang-python",
+  "name": "Python",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Python pour .py, .pyi, .pyw : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "python",
+        "extensions": [
+          ".py",
+          ".pyi",
+          ".pyw"
+        ],
+        "aliases": [
+          "Python"
+        ],
+        "keywords": [
+          "def",
+          "class",
+          "return",
+          "if",
+          "else",
+          "elif",
+          "for",
+          "while",
+          "in",
+          "is",
+          "not",
+          "and",
+          "or",
+          "None",
+          "True",
+          "False",
+          "try",
+          "except",
+          "finally",
+          "with",
+          "as",
+          "lambda",
+          "yield",
+          "pass",
+          "break",
+          "continue",
+          "import",
+          "from",
+          "global",
+          "nonlocal",
+          "assert",
+          "del",
+          "raise",
+          "async",
+          "await"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

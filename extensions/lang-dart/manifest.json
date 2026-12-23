@@ -1,0 +1,73 @@
+{
+  "id": "lang-dart",
+  "name": "Dart",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Dart pour .dart : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "dart",
+        "extensions": [
+          ".dart"
+        ],
+        "aliases": [
+          "Dart"
+        ],
+        "keywords": [
+          "void",
+          "var",
+          "final",
+          "const",
+          "if",
+          "else",
+          "for",
+          "while",
+          "switch",
+          "case",
+          "default",
+          "return",
+          "class",
+          "interface",
+          "abstract",
+          "extension",
+          "import",
+          "export",
+          "try",
+          "catch",
+          "finally",
+          "new",
+          "true",
+          "false",
+          "null",
+          "static",
+          "late",
+          "required",
+          "covariant",
+          "factory",
+          "get",
+          "set"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

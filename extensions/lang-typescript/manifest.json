@@ -1,0 +1,115 @@
+{
+  "id": "lang-typescript",
+  "name": "TypeScript",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage TypeScript pour .ts, .tsx, .mts, .cts : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "typescript",
+        "extensions": [
+          ".ts",
+          ".tsx",
+          ".mts",
+          ".cts"
+        ],
+        "aliases": [
+          "TypeScript",
+          "TS"
+        ],
+        "keywords": [
+          "any",
+          "as",
+          "asserts",
+          "bigint",
+          "boolean",
+          "break",
+          "case",
+          "catch",
+          "class",
+          "const",
+          "constructor",
+          "continue",
+          "debugger",
+          "declare",
+          "default",
+          "delete",
+          "do",
+          "else",
+          "enum",
+          "extends",
+          "false",
+          "finally",
+          "for",
+          "from",
+          "function",
+          "get",
+          "if",
+          "implements",
+          "import",
+          "in",
+          "index",
+          "interface",
+          "keyof",
+          "let",
+          "module",
+          "namespace",
+          "never",
+          "new",
+          "null",
+          "number",
+          "object",
+          "package",
+          "private",
+          "protected",
+          "public",
+          "readonly",
+          "require",
+          "return",
+          "set",
+          "short",
+          "static",
+          "string",
+          "super",
+          "switch",
+          "symbol",
+          "this",
+          "throw",
+          "true",
+          "try",
+          "type",
+          "typeof",
+          "undefined",
+          "unique",
+          "unknown",
+          "using",
+          "var",
+          "void",
+          "while",
+          "with",
+          "yield"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

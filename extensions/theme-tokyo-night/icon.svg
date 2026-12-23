@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>theme-tokyo-night</title>
+  <rect width="64" height="64" rx="12" fill="#163b2b"/>
+  <rect x="11" y="12" width="19" height="19" rx="4" fill="#1a1b26"/>
+  <rect x="34" y="12" width="19" height="19" rx="4" fill="#c0caf5"/>
+  <rect x="11" y="35" width="19" height="19" rx="4" fill="#565f89"/>
+  <rect x="34" y="35" width="19" height="19" rx="4" fill="#bb9af7"/>
+</svg>

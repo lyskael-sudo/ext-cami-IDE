@@ -1,0 +1,35 @@
+{
+  "id": "pack-search-guide",
+  "name": "Search Guide",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Utiliser la recherche de fichiers et la recherche textuelle du workspace.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-search-open",
+        "title": "Search Guide: Recherche",
+        "action": "show-search"
+      },
+      {
+        "id": "cmd-search-explorer",
+        "title": "Search Guide: Explorateur",
+        "action": "show-explorer"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-search-open",
+        "title": "Search Guide Menu: Recherche",
+        "command": "cmd-search-open"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-search-guide",
+        "title": "Search Guide",
+        "content": "SEARCH GUIDE\n\nRechercher un fichier\n  Utilisez ouvrir rapidement un fichier pour un chemin connu.\n  Utilisez la recherche pour un motif dans le workspace.\n\nRecherche textuelle\n  Verifiez le dossier et les fichiers inclus.\n  Distinguez la casse et les motifs reguliers selon l interface.\n  Examinez les resultats avant d ouvrir.\n\nGrands workspaces\n  La recherche peut prendre du temps et consommer de la memoire.\n  Restez sur un sous-dossier pour iterer plus vite.\n  Les performances sur de tres grands depots restent a mesurer.\n\nResultats\n  Un clic ouvre le fichier a la occurrence.\n  Un fichier modifie peut demander un enregistrement.\n  Les conflits de buffer sont avertis dans Output."
+      }
+    ]
+  }
+}

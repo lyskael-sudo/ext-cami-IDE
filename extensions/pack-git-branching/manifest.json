@@ -1,0 +1,45 @@
+{
+  "id": "pack-git-branching",
+  "name": "Git Branching",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Flux de travail sur les branches, les merges et les integrations.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-branch-git",
+        "title": "Git Branching: Git",
+        "action": "show-git"
+      },
+      {
+        "id": "cmd-branch-terminal",
+        "title": "Git Branching: Terminal",
+        "action": "toggle-terminal"
+      },
+      {
+        "id": "cmd-branch-search",
+        "title": "Git Branching: Rechercher",
+        "action": "show-search"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-branch-git",
+        "title": "Git Branching Menu: Git",
+        "command": "cmd-branch-git"
+      },
+      {
+        "id": "menu-branch-terminal",
+        "title": "Git Branching Menu: Terminal",
+        "command": "cmd-branch-terminal"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-git-branching",
+        "title": "Git Branching",
+        "content": "GIT BRANCHING\n\nFlux\n  Partir d une branche d actualisation.\n  Creer une branche d intention.\n  Commiter par petits etapes.\n  Integrer puis pousser.\n\nCommandes\n  git switch -c feature/nom\n  git switch main\n  git pull --rebase\n  git merge feature/nom\n  git branch -d feature/nom\n\nConflits\n  Ouvrez les fichiers conflicts.\n  Editez les zones de conflit.\n  Valez le resultat puis continuez la fusion.\n\nRegles\n  Gardez les branches courtes et explicitees.\n  Ne forcez pas une branche partagee sans accord.\n  Verifiez les tests avant l integration."
+      }
+    ]
+  }
+}

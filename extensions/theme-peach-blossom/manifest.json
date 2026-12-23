@@ -1,0 +1,112 @@
+{
+  "id": "theme-peach-blossom",
+  "name": "Peach Blossom",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Thème Peach Blossom pour Monaco, base vs-dark, avec saumon rose et bleu doux.",
+  "contributes": {
+    "themes": [
+      {
+        "id": "peach-blossom",
+        "label": "Peach Blossom",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#2e1f27",
+          "editor.foreground": "#ffd7c4",
+          "editorLineNumber.foreground": "#8a6b72",
+          "editorLineNumber.activeForeground": "#ffd7c4",
+          "editorCursor.foreground": "#9cd1e6",
+          "editor.selectionBackground": "#4a2e38",
+          "editor.inactiveSelectionBackground": "#4a2e38",
+          "editor.lineHighlightBackground": "#35242b",
+          "editorWidget.background": "#3a2730",
+          "editorWidget.border": "#5a3d46",
+          "editorGutter.background": "#2e1f27",
+          "sideBar.background": "#3a2730",
+          "sideBar.foreground": "#ffd7c4",
+          "activityBar.background": "#3a2730",
+          "activityBar.foreground": "#ffd7c4",
+          "activityBarBadge.background": "#9cd1e6",
+          "activityBarBadge.foreground": "#2e1f27",
+          "tab.activeBackground": "#2e1f27",
+          "tab.inactiveBackground": "#3a2730",
+          "editorGroupHeader.tabsBackground": "#3a2730",
+          "panel.background": "#3a2730",
+          "panel.border": "#5a3d46",
+          "terminal.background": "#2e1f27",
+          "terminal.foreground": "#ffd7c4",
+          "focusBorder": "#9cd1e6",
+          "contrastBorder": "#5a3d46",
+          "editorIndentGuide.background": "#5a3d46",
+          "editorLineHighlight.background": "#35242b",
+          "scrollbarSlider.background": "#5a3d46",
+          "scrollbarSlider.hoverBackground": "#8a6b72",
+          "scrollbarSlider.activeBackground": "#9cd1e6"
+        },
+        "rules": [
+          {
+            "token": "comment",
+            "foreground": "#8a6b72",
+            "fontStyle": "italic"
+          },
+          {
+            "token": "keyword",
+            "foreground": "#ff9db1"
+          },
+          {
+            "token": "keyword.control",
+            "foreground": "#ff9db1"
+          },
+          {
+            "token": "string",
+            "foreground": "#b8e0d2"
+          },
+          {
+            "token": "number",
+            "foreground": "#ffd58f"
+          },
+          {
+            "token": "type",
+            "foreground": "#9cd1e6"
+          },
+          {
+            "token": "function",
+            "foreground": "#ffb4a2"
+          },
+          {
+            "token": "variable",
+            "foreground": "#ffd7c4"
+          },
+          {
+            "token": "constant",
+            "foreground": "#ffd58f"
+          },
+          {
+            "token": "operator",
+            "foreground": "#ff9db1"
+          },
+          {
+            "token": "delimiter",
+            "foreground": "#ffd7c4"
+          },
+          {
+            "token": "tag",
+            "foreground": "#ff9db1"
+          },
+          {
+            "token": "attribute",
+            "foreground": "#9cd1e6"
+          },
+          {
+            "token": "property",
+            "foreground": "#ffb4a2"
+          },
+          {
+            "token": "regex",
+            "foreground": "#b8e0d2"
+          }
+        ]
+      }
+    ]
+  }
+}

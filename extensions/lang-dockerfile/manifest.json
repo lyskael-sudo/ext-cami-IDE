@@ -1,0 +1,56 @@
+{
+  "id": "lang-dockerfile",
+  "name": "Dockerfile",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Dockerfile pour .dockerfile : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "dockerfile",
+        "extensions": [
+          ".dockerfile"
+        ],
+        "aliases": [
+          "Dockerfile",
+          "Docker"
+        ],
+        "keywords": [
+          "FROM",
+          "RUN",
+          "COPY",
+          "ADD",
+          "ENV",
+          "WORKDIR",
+          "CMD",
+          "ENTRYPOINT",
+          "EXPOSE",
+          "VOLUME",
+          "USER",
+          "ARG",
+          "LABEL",
+          "HEALTHCHECK",
+          "STOPSIGNAL",
+          "ONBUILD",
+          "ARG",
+          "ENV"
+        ],
+        "lineComment": "#",
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

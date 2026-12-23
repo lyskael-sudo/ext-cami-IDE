@@ -1,0 +1,112 @@
+{
+  "id": "theme-synthwave",
+  "name": "Synthwave",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Thème Synthwave pour Monaco, base vs-dark, avec magenta, jaune et bleu électrique.",
+  "contributes": {
+    "themes": [
+      {
+        "id": "synthwave",
+        "label": "Synthwave",
+        "base": "vs-dark",
+        "colors": {
+          "editor.background": "#1a1c2c",
+          "editor.foreground": "#ffffff",
+          "editorLineNumber.foreground": "#6d6f8c",
+          "editorLineNumber.activeForeground": "#ffffff",
+          "editorCursor.foreground": "#4ed4ae",
+          "editor.selectionBackground": "#3a3f5c",
+          "editor.inactiveSelectionBackground": "#3a3f5c",
+          "editor.lineHighlightBackground": "#22253a",
+          "editorWidget.background": "#242938",
+          "editorWidget.border": "#6d6f8c",
+          "editorGutter.background": "#1a1c2c",
+          "sideBar.background": "#242938",
+          "sideBar.foreground": "#ffffff",
+          "activityBar.background": "#242938",
+          "activityBar.foreground": "#ffffff",
+          "activityBarBadge.background": "#4ed4ae",
+          "activityBarBadge.foreground": "#1a1c2c",
+          "tab.activeBackground": "#1a1c2c",
+          "tab.inactiveBackground": "#242938",
+          "editorGroupHeader.tabsBackground": "#242938",
+          "panel.background": "#242938",
+          "panel.border": "#6d6f8c",
+          "terminal.background": "#1a1c2c",
+          "terminal.foreground": "#ffffff",
+          "focusBorder": "#4ed4ae",
+          "contrastBorder": "#6d6f8c",
+          "editorIndentGuide.background": "#6d6f8c",
+          "editorLineHighlight.background": "#22253a",
+          "scrollbarSlider.background": "#6d6f8c",
+          "scrollbarSlider.hoverBackground": "#6d6f8c",
+          "scrollbarSlider.activeBackground": "#4ed4ae"
+        },
+        "rules": [
+          {
+            "token": "comment",
+            "foreground": "#6d6f8c",
+            "fontStyle": "italic"
+          },
+          {
+            "token": "keyword",
+            "foreground": "#f97ade"
+          },
+          {
+            "token": "keyword.control",
+            "foreground": "#f97ade"
+          },
+          {
+            "token": "string",
+            "foreground": "#f8f872"
+          },
+          {
+            "token": "number",
+            "foreground": "#4ed4ae"
+          },
+          {
+            "token": "type",
+            "foreground": "#8f9ffa"
+          },
+          {
+            "token": "function",
+            "foreground": "#4ed4ae"
+          },
+          {
+            "token": "variable",
+            "foreground": "#ffffff"
+          },
+          {
+            "token": "constant",
+            "foreground": "#f97ade"
+          },
+          {
+            "token": "operator",
+            "foreground": "#f97ade"
+          },
+          {
+            "token": "delimiter",
+            "foreground": "#ffffff"
+          },
+          {
+            "token": "tag",
+            "foreground": "#f97ade"
+          },
+          {
+            "token": "attribute",
+            "foreground": "#8f9ffa"
+          },
+          {
+            "token": "property",
+            "foreground": "#4ed4ae"
+          },
+          {
+            "token": "regex",
+            "foreground": "#f8f872"
+          }
+        ]
+      }
+    ]
+  }
+}

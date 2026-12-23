@@ -1,0 +1,76 @@
+{
+  "id": "lang-swift",
+  "name": "Swift",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Swift pour .swift : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "swift",
+        "extensions": [
+          ".swift"
+        ],
+        "aliases": [
+          "Swift"
+        ],
+        "keywords": [
+          "func",
+          "var",
+          "let",
+          "if",
+          "else",
+          "switch",
+          "case",
+          "default",
+          "for",
+          "while",
+          "repeat",
+          "return",
+          "class",
+          "struct",
+          "enum",
+          "protocol",
+          "extension",
+          "import",
+          "guard",
+          "defer",
+          "do",
+          "catch",
+          "throw",
+          "try",
+          "none",
+          "some",
+          "true",
+          "false",
+          "nil",
+          "self",
+          "init",
+          "deinit",
+          "subscript",
+          "operator",
+          "associatedtype"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

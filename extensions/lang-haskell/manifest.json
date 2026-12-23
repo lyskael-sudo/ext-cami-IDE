@@ -1,0 +1,67 @@
+{
+  "id": "lang-haskell",
+  "name": "Haskell",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Haskell pour .hs, .lhs : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "haskell",
+        "extensions": [
+          ".hs",
+          ".lhs"
+        ],
+        "aliases": [
+          "Haskell"
+        ],
+        "keywords": [
+          "module",
+          "import",
+          "data",
+          "type",
+          "newtype",
+          "class",
+          "instance",
+          "where",
+          "let",
+          "in",
+          "if",
+          "then",
+          "else",
+          "case",
+          "of",
+          "true",
+          "false",
+          "Nothing",
+          "Just",
+          "return",
+          "do",
+          "deriving",
+          "qualified",
+          "as",
+          "pattern"
+        ],
+        "lineComment": "--",
+        "blockComment": [
+          "{-",
+          "-}"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

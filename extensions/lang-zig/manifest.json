@@ -1,0 +1,68 @@
+{
+  "id": "lang-zig",
+  "name": "Zig",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Zig pour .zig : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "zig",
+        "extensions": [
+          ".zig"
+        ],
+        "aliases": [
+          "Zig"
+        ],
+        "keywords": [
+          "pub",
+          "const",
+          "var",
+          "fn",
+          "if",
+          "else",
+          "switch",
+          "for",
+          "while",
+          "break",
+          "continue",
+          "return",
+          "struct",
+          "enum",
+          "union",
+          "error",
+          "defer",
+          "errdefer",
+          "catch",
+          "orelse",
+          "and",
+          "or",
+          "true",
+          "false",
+          "null",
+          "async",
+          "await"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

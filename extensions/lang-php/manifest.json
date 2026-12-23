@@ -1,0 +1,76 @@
+{
+  "id": "lang-php",
+  "name": "PHP",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage PHP pour .php, .phtml : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "php",
+        "extensions": [
+          ".php",
+          ".phtml"
+        ],
+        "aliases": [
+          "PHP"
+        ],
+        "keywords": [
+          "function",
+          "class",
+          "interface",
+          "trait",
+          "namespace",
+          "use",
+          "return",
+          "if",
+          "else",
+          "elseif",
+          "foreach",
+          "as",
+          "while",
+          "for",
+          "switch",
+          "case",
+          "break",
+          "continue",
+          "echo",
+          "print",
+          "new",
+          "try",
+          "catch",
+          "finally",
+          "public",
+          "private",
+          "protected",
+          "static",
+          "array",
+          "true",
+          "false",
+          "null",
+          "match",
+          "fn"
+        ],
+        "lineComment": "//",
+        "blockComment": [
+          "/*",
+          "*/"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

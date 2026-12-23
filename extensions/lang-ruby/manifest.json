@@ -1,0 +1,73 @@
+{
+  "id": "lang-ruby",
+  "name": "Ruby",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Configuration de langage Ruby pour .rb, .rake, .gemspec : mots-clés, commentaires et paires de crochets. Aucun serveur de langage externe n'est requis.",
+  "contributes": {
+    "languages": [
+      {
+        "id": "ruby",
+        "extensions": [
+          ".rb",
+          ".rake",
+          ".gemspec"
+        ],
+        "aliases": [
+          "Ruby",
+          "Rake",
+          "Gemspec"
+        ],
+        "keywords": [
+          "def",
+          "end",
+          "class",
+          "module",
+          "if",
+          "elsif",
+          "else",
+          "unless",
+          "while",
+          "until",
+          "for",
+          "in",
+          "do",
+          "begin",
+          "rescue",
+          "ensure",
+          "return",
+          "yield",
+          "lambda",
+          "require",
+          "include",
+          "extend",
+          "attr_reader",
+          "attr_writer",
+          "attr_accessor",
+          "true",
+          "false",
+          "nil"
+        ],
+        "lineComment": "#",
+        "blockComment": [
+          "=begin",
+          "=end"
+        ],
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "pack-workbench",
+  "name": "Cami Workbench",
+  "publisher": "Cami Community",
+  "version": "1.0.0",
+  "description": "Navigation rapide entre les vues de Cami et panneaux de référence pour le quotidien.",
+  "contributes": {
+    "commands": [
+      {
+        "id": "cmd-open-explorer",
+        "title": "Workbench: Ouvrir l explorateur",
+        "action": "show-explorer"
+      },
+      {
+        "id": "cmd-open-search",
+        "title": "Workbench: Rechercher dans le workspace",
+        "action": "show-search"
+      },
+      {
+        "id": "cmd-open-git",
+        "title": "Workbench: Ouvrir Git",
+        "action": "show-git"
+      },
+      {
+        "id": "cmd-open-tasks",
+        "title": "Workbench: Ouvrir les tâches",
+        "action": "show-tasks"
+      },
+      {
+        "id": "cmd-open-gole",
+        "title": "Workbench: Ouvrir Gole",
+        "action": "show-gole"
+      },
+      {
+        "id": "cmd-toggle-terminal",
+        "title": "Workbench: Afficher ou masquer le terminal",
+        "action": "toggle-terminal"
+      }
+    ],
+    "menus": [
+      {
+        "id": "menu-explorer",
+        "title": "Workbench Menu: Explorateur",
+        "command": "cmd-open-explorer"
+      },
+      {
+        "id": "menu-search",
+        "title": "Workbench Menu: Recherche",
+        "command": "cmd-open-search"
+      },
+      {
+        "id": "menu-terminal",
+        "title": "Workbench Menu: Terminal",
+        "command": "cmd-toggle-terminal"
+      }
+    ],
+    "panels": [
+      {
+        "id": "panel-workbench-overview",
+        "title": "Workbench Overview",
+        "content": "CAMI WORKBENCH\n\nVues rapides\n  Explorateur : arborescence et fichiers du workspace.\n  Recherche : recherche textuelle dans le workspace.\n  Git : etat, diffs, validation et branche.\n  Taches : taches du workspace et sortie des commandes.\n  Gole : assistant et actions approuvees.\n  Terminal : shell integre avec les droits de l utilisateur.\n\nRaccourcis\n  Ctrl+P ou Cmd+P : ouvrir un fichier rapidement.\n  Ctrl+Shift+P ou Cmd+Shift+P : palette de commandes.\n  Ctrl+S ou Cmd+S : enregistrer le fichier actif.\n  Ctrl+Alt+S ou Cmd+Alt+S : enregistrer tous les fichiers.\n  Ctrl+W ou Cmd+W : fermer l onglet actif.\n  Ctrl+B ou Cmd+B : afficher ou masquer la barre laterale.\n  Ctrl+J ou Cmd+J : afficher ou masquer le panneau inferieur.\n\nConfiance du workspace\n  Un workspace non approuve est en lecture seule pour les actions\n  d outils et de terminal. Approuvez-le depuis l ecran de confiance."
+      },
+      {
+        "id": "panel-workbench-git",
+        "title": "Workbench Git and Files",
+        "content": "GIT AND FILES\n\nLe panneau Git affiche l etat du depot, les diff et les fichiers prepares.\nUtilisez l explorateur pour creer, renommer ou supprimer un fichier.\nLa suppression vers la corbeille reste recoverable depuis le systeme.\n\nQuand un fichier est modifie\n  1. Enregistrez le fichier actif si le contenu doit etre conserve.\n  2. Verifiez le diff avant de valider un commit.\n  3. Utilisez des messages de commit explicites et courts.\n\nAstuce\n  Les fichiers non enregistres sont conserves lors d un rechargement\n  de fichier par Gole ; un avertissement est ajoute a la sortie."
+      }
+    ]
+  }
+}
